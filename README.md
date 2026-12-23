@@ -103,8 +103,9 @@ plainly:
 
 This repository contains the compiled web build of the judge demo only — not
 the academy's source code. All lesson content is original. Third-party PDF
-links were removed from the public demo. CanvasKit loads from Google's CDN;
-everything else is self-contained and works offline after first load.
+links were removed from the public demo. CanvasKit is bundled locally in
+this repository (no CDN); the demo is self-contained and works offline
+after first load.
 
 Built by Sami Nouh, a Saudi secondary-school student, for ForgeHacks
 December 2026 (AI + Education track).

@@ -471,6 +471,262 @@
      "skill": "Grammar — المضارع التام Present Perfect مع since/for - خطأ شائع",
      "source": "original_generated",
      "concept": "Present Perfect التركيب"
+    },
+    {
+     "id": "sec-english-g1-01-x01",
+     "prompt": "في رسالة لصديقك كتبت: My little brother ___ just learned to ride a bicycle. أكمل بما يناسب الفاعل.",
+     "options": [
+      "has",
+      "is",
+      "have",
+      "does"
+     ],
+     "correct_index": 0,
+     "why": "الفاعل مفرد غائب (my brother) فيأخذ has ثم التصريف الثالث learned.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "have / has"
+    },
+    {
+     "id": "sec-english-g1-01-x02",
+     "prompt": "أخبرك معلمك عن فريقين: Both teams ___ submitted their reports. أكمل.",
+     "options": [
+      "was",
+      "has",
+      "have",
+      "does"
+     ],
+     "correct_index": 2,
+     "why": "الفاعل جمع (both teams) فيأخذ have.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "have / has"
+    },
+    {
+     "id": "sec-english-g1-01-x03",
+     "prompt": "أي جملة تخبر أن باب المختبر ما زال مغلقاً الآن لأن المفتاح ضاع؟",
+     "options": [
+      "I will lose the lab key tomorrow.",
+      "I lost the lab key last week and found it later.",
+      "I lose the lab key every day.",
+      "I have lost the lab key, so we cannot open the door."
+     ],
+     "correct_index": 3,
+     "why": "المضارع التام يربط حدث الفقد بنتيجة حاضرة: الباب لا يُفتح الآن.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "Present Perfect التركيب"
+    },
+    {
+     "id": "sec-english-g1-01-x04",
+     "prompt": "زميلك يقول إنه زار المتحف أمس تحديداً. أي صياغة صحيحة لخبره؟",
+     "options": [
+      "I visited the museum yesterday.",
+      "I am visited the museum yesterday.",
+      "I have visit the museum yesterday.",
+      "I have visited the museum yesterday."
+     ],
+     "correct_index": 0,
+     "why": "مع وقت ماضٍ محدد مثل yesterday نستخدم الماضي البسيط لا المضارع التام.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "Present Perfect التركيب"
+    },
+    {
+     "id": "sec-english-g1-01-x05",
+     "prompt": "كتبت في مذكراتك: We have ___ a short story in English class. أي فعل يكملها بصورة صحيحة؟",
+     "options": [
+      "wrote",
+      "writing",
+      "write",
+      "written"
+     ],
+     "correct_index": 3,
+     "why": "بعد have يأتي التصريف الثالث written، أما wrote فماضٍ بسيط.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "past participle التصريف الثالث"
+    },
+    {
+     "id": "sec-english-g1-01-x06",
+     "prompt": "في إعلان المدرسة: The library has ___ new books for the science club. أكمل.",
+     "options": [
+      "buys",
+      "bought",
+      "buying",
+      "buyed"
+     ],
+     "correct_index": 1,
+     "why": "التصريف الثالث من buy هو bought، ولا توجد صورة buyed.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "past participle التصريف الثالث"
+    },
+    {
+     "id": "sec-english-g1-01-x07",
+     "prompt": "أي جملة خالية من خطأ في التصريف الثالث؟",
+     "options": [
+      "She has takes the bus to school today.",
+      "She has taking the bus to school today.",
+      "She has taken the bus to school today.",
+      "She has took the bus to school today."
+     ],
+     "correct_index": 2,
+     "why": "التصريف الثالث من take هو taken، وtook ماضٍ بسيط لا يأتي بعد has.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "past participle التصريف الثالث"
+    },
+    {
+     "id": "sec-english-g1-01-x08",
+     "prompt": "انتقلت أسرتك إلى الحي في مارس وما زالت تسكنه. أكمل: We have lived in this neighbourhood ___ March.",
+     "options": [
+      "since",
+      "for",
+      "at",
+      "until"
+     ],
+     "correct_index": 0,
+     "why": "مارس نقطة انطلاق محددة فتأخذ since.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "since + نقطة انطلاق"
+    },
+    {
+     "id": "sec-english-g1-01-x09",
+     "prompt": "صديقك تعرفه منذ أن التقيتما في النادي. أكمل: I have known Khalid ___ we joined the tech club.",
+     "options": [
+      "while",
+      "during",
+      "since",
+      "for"
+     ],
+     "correct_index": 2,
+     "why": "تأتي since قبل جملة ماضية بسيطة تدل على لحظة البداية.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "since + نقطة انطلاق"
+    },
+    {
+     "id": "sec-english-g1-01-x10",
+     "prompt": "تتدرب على الخطابة منذ ثلاثة أشهر وما زلت تتدرب. أكمل: I have practised public speaking ___ three months.",
+     "options": [
+      "at",
+      "for",
+      "from",
+      "since"
+     ],
+     "correct_index": 1,
+     "why": "ثلاثة أشهر طول مدة لا نقطة بداية، فتأخذ for.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "for + مدة زمنية"
+    },
+    {
+     "id": "sec-english-g1-01-x11",
+     "prompt": "أي جملة تعني أن الانتظار استمر ساعتين حتى الآن؟",
+     "options": [
+      "The visitors have waited at two hours.",
+      "The visitors have waited two hours ago.",
+      "The visitors have waited since two hours.",
+      "The visitors have waited for two hours."
+     ],
+     "correct_index": 3,
+     "why": "المدة two hours تأخذ for، ولا تأتي since قبل مدة.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "for + مدة زمنية"
+    },
+    {
+     "id": "sec-english-g1-01-x12",
+     "prompt": "وصل القطار قبل لحظات. أكمل: The train has ___ arrived at the platform.",
+     "options": [
+      "ever",
+      "ago",
+      "just",
+      "yet"
+     ],
+     "correct_index": 2,
+     "why": "just تعني للتوّ وتأتي بين has والتصريف الثالث في الإثبات.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "just / already / yet"
+    },
+    {
+     "id": "sec-english-g1-01-x13",
+     "prompt": "أنهت سارة واجبها قبل الموعد المتوقع. أكمل: Sara has ___ finished her homework, so she is reading now.",
+     "options": [
+      "just now ago",
+      "yet",
+      "still not",
+      "already"
+     ],
+     "correct_index": 3,
+     "why": "already تعني بالفعل وتدل على إتمام قبل المتوقع، وتأتي في الوسط.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "just / already / yet"
+    },
+    {
+     "id": "sec-english-g1-01-x14",
+     "prompt": "تسأل أخاك إن كان رتّب غرفته حتى الآن. أكمل: Have you tidied your room ___?",
+     "options": [
+      "ever",
+      "yet",
+      "just",
+      "already"
+     ],
+     "correct_index": 1,
+     "why": "yet تأتي في آخر السؤال بمعنى «بعد/حتى الآن».",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "just / already / yet"
+    },
+    {
+     "id": "sec-english-g1-01-x15",
+     "prompt": "أي سؤال يسأل عن خبرة في الحياة دون وقت محدد؟",
+     "options": [
+      "Have you ever tried programming?",
+      "Are you ever try programming?",
+      "Do you ever tried programming last year?",
+      "Did you ever tried programming yesterday?"
+     ],
+     "correct_index": 0,
+     "why": "السؤال عن خبرة عامة دون وقت محدد يكون بالمضارع التام.",
+     "difficulty": "صعب",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "Present Perfect التركيب"
+    },
+    {
+     "id": "sec-english-g1-01-x16",
+     "prompt": "بدأت حفظ السورة يوم الاثنين الماضي وما زلت تراجعها، واليوم الخميس. أي جملة أدق؟",
+     "options": [
+      "I have revised the surah since three days.",
+      "I have revised the surah since Monday.",
+      "I have revised the surah for Monday.",
+      "I have revised the surah since three day."
+     ],
+     "correct_index": 1,
+     "why": "الاثنين نقطة انطلاق فتأخذ since، والمدة وحدها تأخذ for.",
+     "difficulty": "صعب",
+     "skill": "Grammar — المضارع التام Present Perfect مع since/for - تطبيق",
+     "source": "original_authored",
+     "concept": "since + نقطة انطلاق"
     }
    ],
    "whiteboard": {
@@ -697,7 +953,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -1613,6 +1870,262 @@
      "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - خطأ شائع",
      "source": "original_generated",
      "concept": "context السياق"
+    },
+    {
+     "id": "sec-english-g1-02-x01",
+     "prompt": "خمّن معنى scarce في: Water is scarce in the desert, so travellers carry bottles with them.",
+     "options": [
+      "بارد",
+      "وفير",
+      "نادر/قليل",
+      "سريع"
+     ],
+     "correct_index": 2,
+     "why": "حمل المسافرين القوارير يلمّح إلى أن الماء قليل نادر.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "context السياق"
+    },
+    {
+     "id": "sec-english-g1-02-x02",
+     "prompt": "خمّن معنى delay في: The flight delay meant we waited three extra hours at the airport.",
+     "options": [
+      "تذكرة",
+      "إلغاء نهائي",
+      "تأخير",
+      "هبوط"
+     ],
+     "correct_index": 2,
+     "why": "الانتظار ثلاث ساعات إضافية يدل على التأخير.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "context السياق"
+    },
+    {
+     "id": "sec-english-g1-02-x03",
+     "prompt": "خمّن معنى reluctant في: He was reluctant to speak, so he stayed silent and looked at the floor.",
+     "options": [
+      "غاضب من الجميع",
+      "متحمس جداً",
+      "متردد/غير راغب",
+      "واثق تماماً"
+     ],
+     "correct_index": 2,
+     "why": "الصمت والنظر إلى الأرض يلمّحان إلى التردد وعدم الرغبة.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "context السياق"
+    },
+    {
+     "id": "sec-english-g1-02-x04",
+     "prompt": "في كلمة impossible، ماذا تفيد البادئة im- في جملة: It is impossible to finish in one minute؟",
+     "options": [
+      "النفي: غير ممكن",
+      "المبالغة: جداً",
+      "التكرار: مرة أخرى",
+      "المكان: في الداخل"
+     ],
+     "correct_index": 0,
+     "why": "البادئة im- تنفي المعنى فتصبح الكلمة غير ممكن.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "prefix البادئة"
+    },
+    {
+     "id": "sec-english-g1-02-x05",
+     "prompt": "طلب المعلم أن تعيد كتابة الفقرة. أي كلمة تعني ذلك ببادئة مناسبة؟",
+     "options": [
+      "rewrite",
+      "diswrite",
+      "writeful",
+      "unwrite"
+     ],
+     "correct_index": 0,
+     "why": "البادئة re- تعني مرة أخرى، فـrewrite يعيد الكتابة.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "prefix البادئة"
+    },
+    {
+     "id": "sec-english-g1-02-x06",
+     "prompt": "ما معنى disagree في: The two teams disagree about the best design؟",
+     "options": [
+      "يوافق تماماً",
+      "يختلف/لا يوافق",
+      "يصمم من جديد",
+      "يتفق بسرعة"
+     ],
+     "correct_index": 1,
+     "why": "البادئة dis- تعكس agree فيصبح المعنى لا يوافق.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "prefix البادئة"
+    },
+    {
+     "id": "sec-english-g1-02-x07",
+     "prompt": "حوّل teach إلى اسم يدل على من يقوم بالتعليم في: Our ___ explained the rule clearly.",
+     "options": [
+      "teachful",
+      "teachless",
+      "unteach",
+      "teacher"
+     ],
+     "correct_index": 3,
+     "why": "اللاحقة -er تدل على من يقوم بالفعل.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "suffix اللاحقة"
+    },
+    {
+     "id": "sec-english-g1-02-x08",
+     "prompt": "ما معنى careless في: A careless driver may cause an accident؟",
+     "options": [
+      "سائق ماهر",
+      "بطيء دائماً",
+      "حريص جداً",
+      "مهمل/بلا عناية"
+     ],
+     "correct_index": 3,
+     "why": "اللاحقة -less تعني بلا، فالكلمة بلا عناية.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "suffix اللاحقة"
+    },
+    {
+     "id": "sec-english-g1-02-x09",
+     "prompt": "أي كلمة تعني «مليئاً بالأمل» في جملة عن طالب ينتظر النتيجة؟",
+     "options": [
+      "hopeful",
+      "hopeer",
+      "unhope",
+      "hopeless"
+     ],
+     "correct_index": 0,
+     "why": "اللاحقة -ful تعني مليئاً بـ، عكس -less.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "suffix اللاحقة"
+    },
+    {
+     "id": "sec-english-g1-02-x10",
+     "prompt": "أي كلمة أكاديمية تحل محل important في: This is an ___ discovery for medicine؟",
+     "options": [
+      "unimportant",
+      "ordinary",
+      "significant",
+      "tiny"
+     ],
+     "correct_index": 2,
+     "why": "significant مرادفة أكاديمية لـimportant بمعنى مهم.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "important / significant"
+    },
+    {
+     "id": "sec-english-g1-02-x11",
+     "prompt": "ازداد عدد أعضاء النادي من 20 إلى 35. أي فعل يصف ذلك؟",
+     "options": [
+      "The number of members decreased.",
+      "The number of members disappeared.",
+      "The number of members repeated.",
+      "The number of members increased."
+     ],
+     "correct_index": 3,
+     "why": "increase تعني يزيد، وdecrease تعني ينقص.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "increase / decrease"
+    },
+    {
+     "id": "sec-english-g1-02-x12",
+     "prompt": "انخفضت درجة الحرارة ليلاً. أكمل: The temperature ___ at night, so we wore jackets.",
+     "options": [
+      "decreased",
+      "increased",
+      "achieved",
+      "remained higher"
+     ],
+     "correct_index": 0,
+     "why": "ارتداء السترات يدل على أن الحرارة نقصت، أي decreased.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "increase / decrease"
+    },
+    {
+     "id": "sec-english-g1-02-x13",
+     "prompt": "أكمل: The road was crowded; ___, we arrived on time.",
+     "options": [
+      "therefore",
+      "because of",
+      "in addition",
+      "however"
+     ],
+     "correct_index": 3,
+     "why": "however تدل على تعارض: ازدحام ومع ذلك وصلنا في الوقت.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "however / therefore"
+    },
+    {
+     "id": "sec-english-g1-02-x14",
+     "prompt": "أكمل: She practised every day; ___, her typing became faster.",
+     "options": [
+      "instead of",
+      "therefore",
+      "however",
+      "although"
+     ],
+     "correct_index": 1,
+     "why": "therefore تدل على نتيجة للتدريب اليومي.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "however / therefore"
+    },
+    {
+     "id": "sec-english-g1-02-x15",
+     "prompt": "أكمل بما يناسب هدفاً تحقق بعد جهد: After months of training, he ___ his goal.",
+     "options": [
+      "avoided",
+      "achieved",
+      "delayed",
+      "forgot"
+     ],
+     "correct_index": 1,
+     "why": "achieve تعني يحقق هدفاً بعد جهد وترتبط بكلمة goal.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "achieve"
+    },
+    {
+     "id": "sec-english-g1-02-x16",
+     "prompt": "اختر الإملاء الصحيح لكلمة «ضروري» في: Regular sleep is ___ for memory.",
+     "options": [
+      "necessery",
+      "necessary",
+      "neccessary",
+      "necesary"
+     ],
+     "correct_index": 1,
+     "why": "necessary بحرف c واحد وحرفي s.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات أكاديمية أساسية ومهارة تخمين المعنى من السياق وبناء الكلمة (prefix/suffix) - تطبيق",
+     "source": "original_authored",
+     "concept": "necessary إملاؤها"
     }
    ],
    "whiteboard": {
@@ -1841,7 +2354,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -2763,6 +3277,262 @@
      "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - خطأ شائع",
      "source": "original_generated",
      "concept": "Passive Voice التركيب"
+    },
+    {
+     "id": "sec-english-g2-03-x01",
+     "prompt": "في لافتة المصنع: Bottles ___ filled by machines every hour. أكمل.",
+     "options": [
+      "are",
+      "is",
+      "was",
+      "be"
+     ],
+     "correct_index": 0,
+     "why": "الفاعل جمع والحاضر عادة متكررة، فنستخدم are ثم التصريف الثالث.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الحاضر"
+    },
+    {
+     "id": "sec-english-g2-03-x02",
+     "prompt": "أي جملة تخبر أن العربية تُدرَّس في مدرستك عادة؟",
+     "options": [
+      "Arabic is teach at our school.",
+      "Arabic is teaching at our school.",
+      "Arabic is taught at our school.",
+      "Arabic was teach at our school."
+     ],
+     "correct_index": 2,
+     "why": "المجهول في الحاضر: is ثم التصريف الثالث taught.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الحاضر"
+    },
+    {
+     "id": "sec-english-g2-03-x03",
+     "prompt": "بُنِي الجسر الجديد عام 2015. أكمل: The new bridge ___ built in 2015.",
+     "options": [
+      "was",
+      "be",
+      "is",
+      "are"
+     ],
+     "correct_index": 0,
+     "why": "حدث ماضٍ وفاعل مفرد، فنستخدم was ثم built.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الماضي"
+    },
+    {
+     "id": "sec-english-g2-03-x04",
+     "prompt": "أي جملة مجهول في الماضي صحيحة عن نوافذ أُغلقت أمس؟",
+     "options": [
+      "The windows are close yesterday.",
+      "The windows were closed yesterday.",
+      "The windows close yesterday.",
+      "The windows was closed yesterday."
+     ],
+     "correct_index": 1,
+     "why": "النوافذ جمع والماضي yesterday، فنستخدم were ثم closed.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الماضي"
+    },
+    {
+     "id": "sec-english-g2-03-x05",
+     "prompt": "أي جملة مبنية للمجهول تركيباً صحيحاً؟",
+     "options": [
+      "The emails are sent every morning.",
+      "The emails are send every morning.",
+      "The emails sent are every morning.",
+      "The emails send every morning by."
+     ],
+     "correct_index": 0,
+     "why": "التركيب: be بالزمن المناسب ثم التصريف الثالث sent.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "Passive Voice التركيب"
+    },
+    {
+     "id": "sec-english-g2-03-x06",
+     "prompt": "كتبت نورة القصة. في المجهول مع ذكر الكاتبة: The story was written ___ Noura.",
+     "options": [
+      "at",
+      "for",
+      "by",
+      "from"
+     ],
+     "correct_index": 2,
+     "why": "يُذكر الفاعل في نهاية جملة المجهول بعد by.",
+     "difficulty": "سهل",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "by + الفاعل"
+    },
+    {
+     "id": "sec-english-g2-03-x07",
+     "prompt": "حوّل إلى المجهول: The chef prepares the meals.",
+     "options": [
+      "The meals prepare the chef.",
+      "The meals are prepared by the chef.",
+      "The meals were prepare by the chef.",
+      "The chef is prepared by the meals."
+     ],
+     "correct_index": 1,
+     "why": "المفعول به meals يصبح فاعلاً، والحاضر are prepared.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "تحويل الجملة"
+    },
+    {
+     "id": "sec-english-g2-03-x08",
+     "prompt": "حوّل إلى المجهول: Someone stole my bicycle last night.",
+     "options": [
+      "My bicycle stole someone last night.",
+      "My bicycle was steal last night.",
+      "My bicycle was stolen last night.",
+      "My bicycle is steal last night."
+     ],
+     "correct_index": 2,
+     "why": "الماضي last night وفاعل مفرد: was stolen، والفاعل المجهول لا يُذكر.",
+     "difficulty": "صعب",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "تحويل الجملة"
+    },
+    {
+     "id": "sec-english-g2-03-x09",
+     "prompt": "سُرقت دراجتك ولا تعرف السارق. أي صياغة أنسب للإبلاغ؟",
+     "options": [
+      "My bicycle was stolen.",
+      "Someone is my bicycle stolen.",
+      "My bicycle steals someone.",
+      "I stole my bicycle."
+     ],
+     "correct_index": 0,
+     "why": "نستخدم المجهول حين يكون الفاعل مجهولاً وغير مهم ذكره.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "متى نستخدمه؟"
+    },
+    {
+     "id": "sec-english-g2-03-x10",
+     "prompt": "في خبر عن افتتاح مكتبة، التركيز على المكتبة لا على من افتتحها. أي جملة أنسب؟",
+     "options": [
+      "The new library opened the mayor last week.",
+      "Last week opened the library was.",
+      "The mayor was opened by the library.",
+      "The new library was opened last week."
+     ],
+     "correct_index": 3,
+     "why": "المجهول يقدّم الحدث والمفعول به حين لا يهم الفاعل.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "متى نستخدمه؟"
+    },
+    {
+     "id": "sec-english-g2-03-x11",
+     "prompt": "أكمل إعلان المدرسة: Homework ___ checked every Sunday.",
+     "options": [
+      "were",
+      "be check",
+      "are",
+      "is"
+     ],
+     "correct_index": 3,
+     "why": "homework لا يُعدّ ويعامل مفرداً، والحاضر is checked.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الحاضر"
+    },
+    {
+     "id": "sec-english-g2-03-x12",
+     "prompt": "أي جملة تخبر أن الرسائل أُرسلت أمس لا اليوم؟",
+     "options": [
+      "The letters are sent yesterday.",
+      "The letters were send yesterday.",
+      "The letters send yesterday.",
+      "The letters were sent yesterday."
+     ],
+     "correct_index": 3,
+     "why": "الماضي مع الجمع were ثم التصريف الثالث sent.",
+     "difficulty": "صعب",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الماضي"
+    },
+    {
+     "id": "sec-english-g2-03-x13",
+     "prompt": "اختر التصحيح لجملة: The room is clean every day (بمعنى تُنظَّف).",
+     "options": [
+      "The room cleans every day by itself.",
+      "The room is cleaned every day.",
+      "The room was cleaned every day.",
+      "The room cleans is every day."
+     ],
+     "correct_index": 1,
+     "why": "المجهول يحتاج التصريف الثالث cleaned بعد is، لا الصفة clean.",
+     "difficulty": "صعب",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "Passive Voice التركيب"
+    },
+    {
+     "id": "sec-english-g2-03-x14",
+     "prompt": "أي جملة تذكر منفّذ الفعل في موضعه الصحيح؟",
+     "options": [
+      "The poster was by designed Lina.",
+      "The poster was designed by Lina.",
+      "The poster designed was Lina by.",
+      "By Lina the poster designed was."
+     ],
+     "correct_index": 1,
+     "why": "يأتي by والفاعل في نهاية جملة المجهول.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "by + الفاعل"
+    },
+    {
+     "id": "sec-english-g2-03-x15",
+     "prompt": "حوّل إلى المجهول: Students use tablets in the lab.",
+     "options": [
+      "Tablets were use by students in the lab.",
+      "Students are used by tablets in the lab.",
+      "Tablets are used by students in the lab.",
+      "Tablets use students in the lab."
+     ],
+     "correct_index": 2,
+     "why": "tablets مفعول به يصبح فاعلاً جمعاً: are used.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "تحويل الجملة"
+    },
+    {
+     "id": "sec-english-g2-03-x16",
+     "prompt": "أُغلق المتجر مبكراً أمس بسبب المطر. أكمل: The shop ___ closed early yesterday because of the rain.",
+     "options": [
+      "be",
+      "is close",
+      "are",
+      "was"
+     ],
+     "correct_index": 3,
+     "why": "المتجر مفرد والحدث ماضٍ: was closed.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — المبني للمجهول Passive Voice في الحاضر والماضي - تطبيق",
+     "source": "original_authored",
+     "concept": "المجهول في الماضي"
     }
    ],
    "whiteboard": {
@@ -2988,7 +3758,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -3847,6 +4618,262 @@
      "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - خطأ شائع",
      "source": "original_generated",
      "concept": "collocation تركيب شائع"
+    },
+    {
+     "id": "sec-english-g2-04-x01",
+     "prompt": "اتخذ الفريق قراره بعد نقاش. أكمل بالتركيب الطبيعي: The team ___ a decision after the discussion.",
+     "options": [
+      "did a decision make",
+      "did",
+      "attended a decision",
+      "made"
+     ],
+     "correct_index": 3,
+     "why": "التركيب الشائع make a decision لا do a decision.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "collocation تركيب شائع"
+    },
+    {
+     "id": "sec-english-g2-04-x02",
+     "prompt": "أكمل: We need to ___ a plan for the school trip.",
+     "options": [
+      "apply",
+      "do",
+      "make",
+      "attend"
+     ],
+     "correct_index": 2,
+     "why": "make a plan تركيب شائع بمعنى يضع خطة.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "make تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x03",
+     "prompt": "أحرزت تقدماً في الإنجليزية هذا الشهر. أكمل: You have ___ great progress this month.",
+     "options": [
+      "attended",
+      "applied",
+      "done",
+      "made"
+     ],
+     "correct_index": 3,
+     "why": "make progress تعني يحقق تقدماً.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "make تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x04",
+     "prompt": "ارتكب خطأ في الحساب فأعاد الحل. أكمل: He ___ a mistake, so he solved the problem again.",
+     "options": [
+      "met",
+      "did",
+      "made",
+      "kept"
+     ],
+     "correct_index": 2,
+     "why": "make a mistake تركيب شائع بمعنى يرتكب خطأ.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "make تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x05",
+     "prompt": "أكمل قبل اللعب: Finish your homework first; ___ your homework now.",
+     "options": [
+      "attend",
+      "apply for",
+      "do",
+      "make"
+     ],
+     "correct_index": 2,
+     "why": "do homework تركيب شائع لأداء الواجب.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "do تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x06",
+     "prompt": "يجرون بحثاً عن الطاقة الشمسية. أكمل: The students ___ research on solar energy.",
+     "options": [
+      "do",
+      "make",
+      "keep",
+      "miss"
+     ],
+     "correct_index": 0,
+     "why": "do research تعني يجري بحثاً.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "do تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x07",
+     "prompt": "شجّع المعلم طلابه: ___ your best in the exam.",
+     "options": [
+      "Do",
+      "Make",
+      "Apply",
+      "Attend"
+     ],
+     "correct_index": 0,
+     "why": "do your best تعني ابذل أفضل ما عندك.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "do تراكيب"
+    },
+    {
+     "id": "sec-english-g2-04-x08",
+     "prompt": "حجزت موعداً عند طبيب الأسنان. أكمل: I ___ an appointment with the dentist.",
+     "options": [
+      "attended",
+      "missed",
+      "made",
+      "did"
+     ],
+     "correct_index": 2,
+     "why": "make an appointment تعني يحجز موعداً.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "appointment موعد"
+    },
+    {
+     "id": "sec-english-g2-04-x09",
+     "prompt": "التزم بموعدك ولا تتأخر. أكمل: Please ___ your appointment and arrive on time.",
+     "options": [
+      "make a mistake",
+      "keep",
+      "apply",
+      "do research"
+     ],
+     "correct_index": 1,
+     "why": "keep an appointment تعني يلتزم بالموعد.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "appointment موعد"
+    },
+    {
+     "id": "sec-english-g2-04-x10",
+     "prompt": "آخر وقت لتسليم المشروع الخميس. أكمل: The ___ for the project is Thursday.",
+     "options": [
+      "research",
+      "deadline",
+      "progress",
+      "appointment"
+     ],
+     "correct_index": 1,
+     "why": "deadline هو آخر وقت لتسليم عمل.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "deadline الموعد النهائي"
+    },
+    {
+     "id": "sec-english-g2-04-x11",
+     "prompt": "سلّم التقرير قبل الموعد النهائي. أكمل: She managed to ___ the deadline and submit early.",
+     "options": [
+      "attend",
+      "meet",
+      "apply",
+      "miss"
+     ],
+     "correct_index": 1,
+     "why": "meet a deadline تعني يلتزم بالموعد النهائي.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "deadline الموعد النهائي"
+    },
+    {
+     "id": "sec-english-g2-04-x12",
+     "prompt": "فوّت الموعد النهائي فلم يُقبل عمله. أكمل: He ___ the deadline, so his work was not accepted.",
+     "options": [
+      "met",
+      "made",
+      "kept",
+      "missed"
+     ],
+     "correct_index": 3,
+     "why": "miss a deadline تعني يفوّت الموعد النهائي.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "deadline الموعد النهائي"
+    },
+    {
+     "id": "sec-english-g2-04-x13",
+     "prompt": "يحضر اجتماعاً أسبوعياً. أكمل: Our manager ___ a meeting every Monday.",
+     "options": [
+      "does a deadline",
+      "applies for",
+      "makes a mistake",
+      "attends"
+     ],
+     "correct_index": 3,
+     "why": "attend a meeting تعني يحضر اجتماعاً.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "attend / apply for"
+    },
+    {
+     "id": "sec-english-g2-04-x14",
+     "prompt": "تقدّم لوظيفة في المستشفى. أكمل: She decided to ___ a job at the hospital.",
+     "options": [
+      "apply for",
+      "attend",
+      "keep",
+      "meet"
+     ],
+     "correct_index": 0,
+     "why": "apply for a job تعني يتقدم بطلب لوظيفة.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "attend / apply for"
+    },
+    {
+     "id": "sec-english-g2-04-x15",
+     "prompt": "أي جملة بتركيب شائع صحيح كلياً؟",
+     "options": [
+      "Please do your best and make a plan.",
+      "Please attend your best and apply a plan.",
+      "Please make your best and do a plan.",
+      "Please keep your best and miss a plan."
+     ],
+     "correct_index": 0,
+     "why": "do your best وmake a plan تركيبان شائعان صحيحان.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "collocation تركيب شائع"
+    },
+    {
+     "id": "sec-english-g2-04-x16",
+     "prompt": "عندك موعد مرتب مسبقاً مع المدير غداً. أي جملة تصفه بدقة؟",
+     "options": [
+      "I have a deadline with the manager tomorrow.",
+      "I have an appointment with the manager tomorrow.",
+      "I apply for an appointment manager.",
+      "I do an appointment manager tomorrow."
+     ],
+     "correct_index": 1,
+     "why": "appointment موعد مرتب مسبقاً مع شخص.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — كلمات العمل والدراسة والمواعيد وتراكيبها الشائعة collocations - تطبيق",
+     "source": "original_authored",
+     "concept": "appointment موعد"
     }
    ],
    "whiteboard": {
@@ -4072,7 +5099,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -4955,6 +5983,262 @@
      "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - خطأ شائع",
      "source": "original_generated",
      "concept": "main idea الفكرة الرئيسة"
+    },
+    {
+     "id": "sec-english-g2-05-x01",
+     "prompt": "فقرة: «النوم المبكر يحسّن تركيز الطلاب. فمن ينام مبكراً يستيقظ نشيطاً، ويتذكر دروسه أفضل، ويقل نعاسه في الحصة.» ما فكرتها الرئيسة؟",
+     "options": [
+      "النوم المبكر يفيد تركيز الطلاب ونشاطهم",
+      "الحصة الأولى قصيرة",
+      "الطالب يستيقظ نشيطاً أحياناً",
+      "تذكّر الدروس صعب دائماً"
+     ],
+     "correct_index": 0,
+     "why": "بقية الجمل أمثلة تدعم فائدة النوم المبكر للتركيز.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "main idea الفكرة الرئيسة"
+    },
+    {
+     "id": "sec-english-g2-05-x02",
+     "prompt": "في فقرة عن فوائد المشي، أي جملة تفصيل داعم لا فكرة رئيسة؟",
+     "options": [
+      "الرياضة مهمة في الحياة",
+      "الصحة كنز كبير",
+      "المشي عادة صحية للجميع",
+      "المشي ثلاثين دقيقة يومياً يقوّي القلب بحسب دراسة حديثة"
+     ],
+     "correct_index": 3,
+     "why": "الرقم والمثال يشرحان الفكرة الرئيسة ويثبتانها.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "supporting details التفاصيل الداعمة"
+    },
+    {
+     "id": "sec-english-g2-05-x03",
+     "prompt": "قبل قراءة مقال طويل تريد فكرته العامة بسرعة. ماذا تفعل؟",
+     "options": [
+      "تقرأ العنوان وأوائل الجمل بسرعة",
+      "تحفظ كل رقم في النص",
+      "تترجم كل كلمة حرفياً",
+      "تبحث عن سعر منتج واحد"
+     ],
+     "correct_index": 0,
+     "why": "القراءة الخاطفة لأخذ الفكرة العامة دون تفاصيل.",
+     "difficulty": "سهل",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "skimming القراءة الخاطفة"
+    },
+    {
+     "id": "sec-english-g2-05-x04",
+     "prompt": "في جدول رحلات طويل تبحث عن موعد إقلاع رحلتك فقط. أي مهارة؟",
+     "options": [
+      "حفظ الجدول كاملاً",
+      "scanning المسح الباحث",
+      "قراءة كل رحلة ببطء",
+      "skimming القراءة الخاطفة"
+     ],
+     "correct_index": 1,
+     "why": "المسح الباحث لمعلومة محددة كموعد أو رقم.",
+     "difficulty": "سهل",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "scanning المسح الباحث"
+    },
+    {
+     "id": "sec-english-g2-05-x05",
+     "prompt": "أي جملة تصلح جملة موضوع لفقرة عن فوائد القراءة؟",
+     "options": [
+      "Reading improves vocabulary and imagination.",
+      "I bought a blue notebook.",
+      "The book has 200 pages.",
+      "My cousin read a story yesterday."
+     ],
+     "correct_index": 0,
+     "why": "جملة الموضوع تحمل الفكرة الرئيسة للفقرة كلها.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "topic sentence جملة الموضوع"
+    },
+    {
+     "id": "sec-english-g2-05-x06",
+     "prompt": "السؤال: Why was the ticket cheap? والنص يقول: The ticket was not expensive. ما العلاقة؟",
+     "options": [
+      "cheap تعني غالياً",
+      "النص ينفي السؤال تماماً",
+      "cheap في السؤال تقابل not expensive في النص",
+      "لا علاقة بين الجملتين"
+     ],
+     "correct_index": 2,
+     "why": "الكلمات المفتاحية قد تظهر بمرادفاتها في النص.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "keywords الكلمات المفتاحية"
+    },
+    {
+     "id": "sec-english-g2-05-x07",
+     "prompt": "سؤال: What is the passage mainly about? ماذا يطلب؟",
+     "options": [
+      "الفكرة العامة للنص كله",
+      "أول رقم ورد في النص",
+      "اسم شخص ذُكر مرة",
+      "معنى كلمة واحدة صعبة"
+     ],
+     "correct_index": 0,
+     "why": "mainly تعني أساساً، والسؤال عن الفكرة الرئيسة العامة.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "mainly في سؤال الفكرة الرئيسة"
+    },
+    {
+     "id": "sec-english-g2-05-x08",
+     "prompt": "فقرة تذكر أن الأشجار تظلّل الشوارع، وتنقّي الهواء، وتأوي الطيور. ما فكرتها الرئيسة؟",
+     "options": [
+      "الهواء يتلوث في المدن",
+      "الشوارع تحتاج ظلاً في الصيف",
+      "للأشجار فوائد متعددة في المدن",
+      "الطيور تحب الأشجار فقط"
+     ],
+     "correct_index": 2,
+     "why": "الفكرة الرئيسة تجمع الفوائد الثلاث في جملة واحدة.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "main idea الفكرة الرئيسة"
+    },
+    {
+     "id": "sec-english-g2-05-x09",
+     "prompt": "أي عنصر ليس تفصيلاً داعماً في فقرة عن ترشيد الماء؟",
+     "options": [
+      "استخدام دلو بدل الخرطوم لغسل السيارة",
+      "عنوان الفقرة وحده دون شرح",
+      "إصلاح التسربات يوفر لترات كثيرة",
+      "إغلاق الصنبور أثناء تنظيف الأسنان"
+     ],
+     "correct_index": 1,
+     "why": "التفاصيل أمثلة عملية تشرح الفكرة، والعنوان وحده لا يدعمها.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "supporting details التفاصيل الداعمة"
+    },
+    {
+     "id": "sec-english-g2-05-x10",
+     "prompt": "عندك دقيقتان قبل اختبار قراءة. أي تصرف يناسب skimming؟",
+     "options": [
+      "قراءة الحواشي كلها ببطء",
+      "نسخ النص كاملاً",
+      "البحث عن تاريخ واحد محدد",
+      "إلقاء نظرة سريعة على العناوين وبدايات الفقرات"
+     ],
+     "correct_index": 3,
+     "why": "القراءة الخاطفة سريعة للعناوين وأوائل الجمل.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "skimming القراءة الخاطفة"
+    },
+    {
+     "id": "sec-english-g2-05-x11",
+     "prompt": "تبحث في نص عن سنة تأسيس مدرسة. كيف تقرأ؟",
+     "options": [
+      "تلخص الفكرة العامة فقط",
+      "تقرأ كل جملة بتمعن",
+      "تمرّ بعينيك بحثاً عن رقم سنة",
+      "تتوقف عند كل كلمة جديدة"
+     ],
+     "correct_index": 2,
+     "why": "المسح الباحث يستهدف معلومة بعينها كتاريخ.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "scanning المسح الباحث"
+    },
+    {
+     "id": "sec-english-g2-05-x12",
+     "prompt": "فقرة تبدأ: «للتطوع أثر كبير في المجتمع» ثم أمثلة. ما دور الجملة الأولى؟",
+     "options": [
+      "سؤال بلا إجابة",
+      "تفصيل داعم برقم",
+      "خاتمة نهائية للنص كله",
+      "جملة موضوع تحمل الفكرة الرئيسة"
+     ],
+     "correct_index": 3,
+     "why": "جملة الموضوع غالباً في أول الفقرة وتحمل فكرتها.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "topic sentence جملة الموضوع"
+    },
+    {
+     "id": "sec-english-g2-05-x13",
+     "prompt": "سؤال فيه كلمة begin والنص فيه start. ما المهارة المستعملة؟",
+     "options": [
+      "تجاهل السؤال",
+      "حفظ النص غيباً",
+      "ربط الكلمة المفتاحية بمرادفها في النص",
+      "البحث عن رقم فقط"
+     ],
+     "correct_index": 2,
+     "why": "السؤال قد يستعمل مرادفاً لما في النص.",
+     "difficulty": "متوسط",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "keywords الكلمات المفتاحية"
+    },
+    {
+     "id": "sec-english-g2-05-x14",
+     "prompt": "نص عن أسباب تلوث البحر وآثاره وحلوله، وسُئلت mainly. أي إجابة أنسب؟",
+     "options": [
+      "سمكة واحدة ماتت قرب الشاطئ",
+      "لون ماء البحر أزرق",
+      "الصيادون يخرجون فجراً",
+      "تلوث البحر: أسبابه وآثاره وحلوله"
+     ],
+     "correct_index": 3,
+     "why": "الإجابة العامة تشمل النص كله لا مثالاً واحداً.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "mainly في سؤال الفكرة الرئيسة"
+    },
+    {
+     "id": "sec-english-g2-05-x15",
+     "prompt": "فكرة رئيسة: «الرياضة تحسّن المزاج». أي تفصيل يدعمها مباشرة؟",
+     "options": [
+      "الملعب قريب من المدرسة",
+      "النشاط البدني يقلل التوتر ويزيد الشعور بالراحة",
+      "قميص الفريق أخضر",
+      "المباراة تبدأ الساعة الخامسة"
+     ],
+     "correct_index": 1,
+     "why": "التفصيل الداعم يشرح الفكرة ويثبتها بسبب أو مثال.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "supporting details التفاصيل الداعمة"
+    },
+    {
+     "id": "sec-english-g2-05-x16",
+     "prompt": "متى تكون skimming اختياراً خاطئاً؟",
+     "options": [
+      "حين تقرر إن كان النص مفيداً لك",
+      "حين تحتاج رقماً دقيقاً واحداً من جدول",
+      "حين تريد الفكرة العامة قبل القراءة",
+      "حين تستعرض عناوين مقال"
+     ],
+     "correct_index": 1,
+     "why": "الرقم الدقيق يحتاج scanning لا قراءة خاطفة.",
+     "difficulty": "صعب",
+     "skill": "Reading Skills — الفكرة الرئيسة والتفاصيل الداعمة والمسح السريع skimming/scanning - تطبيق",
+     "source": "original_authored",
+     "concept": "skimming القراءة الخاطفة"
     }
    ],
    "whiteboard": {
@@ -5181,7 +6465,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -6090,6 +7375,262 @@
      "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - خطأ شائع",
      "source": "original_generated",
      "concept": "Zero Conditional الصفرية"
+    },
+    {
+     "id": "sec-english-g3-06-x01",
+     "prompt": "حقيقة علمية: If you mix blue and yellow, you ___ green.",
+     "options": [
+      "would got",
+      "get",
+      "will gets",
+      "gets"
+     ],
+     "correct_index": 1,
+     "why": "الصفرية لحقائق دائمة: مضارع بسيط في الطرفين.",
+     "difficulty": "سهل",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Zero Conditional الصفرية"
+    },
+    {
+     "id": "sec-english-g3-06-x02",
+     "prompt": "أي جملة صفرية صحيحة عن النبات؟",
+     "options": [
+      "If plants would not get water, they died.",
+      "If plants do not get water, they die.",
+      "If plants will not get water, they would die.",
+      "If plants did not get water tomorrow, they will die."
+     ],
+     "correct_index": 1,
+     "why": "حقيقة عامة بمضارع بسيط في الشرط والنتيجة.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Zero Conditional الصفرية"
+    },
+    {
+     "id": "sec-english-g3-06-x03",
+     "prompt": "خطة الغد: If the weather is fine tomorrow, we ___ a picnic.",
+     "options": [
+      "would have",
+      "have had",
+      "had",
+      "will have"
+     ],
+     "correct_index": 3,
+     "why": "مستقبل ممكن: If + مضارع ثم will والمصدر.",
+     "difficulty": "سهل",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "First Conditional الأولى"
+    },
+    {
+     "id": "sec-english-g3-06-x04",
+     "prompt": "أي جملة أولى صحيحة عن اختبار قادم؟",
+     "options": [
+      "If you revised tonight, you will remembers more.",
+      "If you revise tonight, you will remember more.",
+      "If you revise tonight, you would remembered more.",
+      "If you will revise tonight, you remember more."
+     ],
+     "correct_index": 1,
+     "why": "الشرط مضارع بسيط والنتيجة will والمصدر.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "First Conditional الأولى"
+    },
+    {
+     "id": "sec-english-g3-06-x05",
+     "prompt": "تتخيل أنك طائر. أكمل: If I were a bird, I ___ over the sea.",
+     "options": [
+      "will fly tomorrow",
+      "flies",
+      "would fly",
+      "flew"
+     ],
+     "correct_index": 2,
+     "why": "خيال غير واقعي: ماضٍ في الشرط وwould والمصدر في النتيجة.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Second Conditional الثانية"
+    },
+    {
+     "id": "sec-english-g3-06-x06",
+     "prompt": "أي جملة تعبّر عن أمنية غير واقعية الآن؟",
+     "options": [
+      "If I have a million riyals tomorrow, I will build a library.",
+      "If I had a million yesterday, I will built a library.",
+      "If I will have a million, I build a library.",
+      "If I had a million riyals, I would build a library."
+     ],
+     "correct_index": 3,
+     "why": "الثانية للخيال: had ثم would build.",
+     "difficulty": "صعب",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Second Conditional الثانية"
+    },
+    {
+     "id": "sec-english-g3-06-x07",
+     "prompt": "تنصح صديقك: If I ___ you, I would apologise.",
+     "options": [
+      "were",
+      "am",
+      "will be",
+      "was"
+     ],
+     "correct_index": 0,
+     "why": "في الثانية الرسمية نستخدم were مع I.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "were مع I في الثانية"
+    },
+    {
+     "id": "sec-english-g3-06-x08",
+     "prompt": "لم يحضر خالد ولا عمر الاجتماع. أي جملة تعني ذلك؟",
+     "options": [
+      "Neither Khalid or Omar attended the meeting.",
+      "Both Khalid nor Omar attended the meeting.",
+      "Neither Khalid nor Omar attended the meeting.",
+      "Either Khalid nor Omar attended the meeting."
+     ],
+     "correct_index": 2,
+     "why": "neither...nor تعني لا هذا ولا ذاك.",
+     "difficulty": "سهل",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "neither...nor المعنى"
+    },
+    {
+     "id": "sec-english-g3-06-x09",
+     "prompt": "أكمل: Neither the students nor the teacher ___ in the lab now.",
+     "options": [
+      "are",
+      "were",
+      "be",
+      "is"
+     ],
+     "correct_index": 3,
+     "why": "الفعل يوافق الأقرب إليه بعد nor وهو teacher المفرد.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "توافق الفعل مع neither...nor"
+    },
+    {
+     "id": "sec-english-g3-06-x10",
+     "prompt": "أكمل: Neither the teacher nor the students ___ ready for the trip.",
+     "options": [
+      "be",
+      "is",
+      "are",
+      "was"
+     ],
+     "correct_index": 2,
+     "why": "الأقرب إلى الفعل students جمع فيأخذ are.",
+     "difficulty": "صعب",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "توافق الفعل مع neither...nor"
+    },
+    {
+     "id": "sec-english-g3-06-x11",
+     "prompt": "تحذير واقعي: If you touch the hot pan, you ___ your hand. أي نتيجة أنسب لمستقبل ممكن؟",
+     "options": [
+      "would burn",
+      "will burn",
+      "burned",
+      "burns"
+     ],
+     "correct_index": 1,
+     "why": "نتيجة مستقبلية ممكنة بـwill والمصدر.",
+     "difficulty": "صعب",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "First Conditional الأولى"
+    },
+    {
+     "id": "sec-english-g3-06-x12",
+     "prompt": "أكمل قاعدة عامة: If metal is heated, it ___.",
+     "options": [
+      "expands",
+      "expanded tomorrow",
+      "will expanded",
+      "would expands"
+     ],
+     "correct_index": 0,
+     "why": "حقيقة دائمة بمضارع بسيط expands.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Zero Conditional الصفرية"
+    },
+    {
+     "id": "sec-english-g3-06-x13",
+     "prompt": "أكمل خيالاً: If we lived near the sea, we ___ every weekend.",
+     "options": [
+      "would swim",
+      "swims",
+      "swam",
+      "will swims"
+     ],
+     "correct_index": 0,
+     "why": "lived ماضٍ للخيال، والنتيجة would swim.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "Second Conditional الثانية"
+    },
+    {
+     "id": "sec-english-g3-06-x14",
+     "prompt": "لا الشاي ولا القهوة عندنا. أكمل: We have neither tea ___ coffee.",
+     "options": [
+      "and",
+      "or",
+      "nor",
+      "but"
+     ],
+     "correct_index": 2,
+     "why": "تأتي nor بعد neither دائماً في هذا التركيب.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "neither...nor المعنى"
+    },
+    {
+     "id": "sec-english-g3-06-x15",
+     "prompt": "أي جملة رسمية صحيحة في الشرطية الثانية؟",
+     "options": [
+      "If she were here, she would help us.",
+      "If she is here tomorrow, she would helped us.",
+      "If she was here, she would helps us.",
+      "If she were here, she will helped us."
+     ],
+     "correct_index": 0,
+     "why": "were مع الفاعل في الثانية وwould والمصدر في النتيجة.",
+     "difficulty": "صعب",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "were مع I في الثانية"
+    },
+    {
+     "id": "sec-english-g3-06-x16",
+     "prompt": "أكمل وعداً مشروطاً: If you finish early, I ___ you with the poster.",
+     "options": [
+      "helps",
+      "would helped",
+      "helped",
+      "will help"
+     ],
+     "correct_index": 3,
+     "why": "شرط مضارع ونتيجة مستقبلية بـwill help.",
+     "difficulty": "متوسط",
+     "skill": "Grammar — الجمل الشرطية Conditionals (الصفرية والأولى والثانية) وتوافق الفاعل والفعل مع neither...nor - تطبيق",
+     "source": "original_authored",
+     "concept": "First Conditional الأولى"
     }
    ],
    "whiteboard": {
@@ -6316,7 +7857,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {
@@ -7195,6 +8737,262 @@
      "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - خطأ شائع",
      "source": "original_generated",
      "concept": "synonym المترادف"
+    },
+    {
+     "id": "sec-english-g3-07-x01",
+     "prompt": "ما أقرب معنى لكلمة begin في: The lesson will begin at eight؟",
+     "options": [
+      "delay",
+      "repeat",
+      "start",
+      "finish"
+     ],
+     "correct_index": 2,
+     "why": "begin وstart مترادفان بمعنى يبدأ.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "synonym المترادف"
+    },
+    {
+     "id": "sec-english-g3-07-x02",
+     "prompt": "أي كلمة ترادف rapid في: a rapid response؟",
+     "options": [
+      "fast",
+      "careful",
+      "slow",
+      "silent"
+     ],
+     "correct_index": 0,
+     "why": "rapid وfast بمعنى سريع.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "synonym المترادف"
+    },
+    {
+     "id": "sec-english-g3-07-x03",
+     "prompt": "ما ضد ancient في وصف مبنى؟",
+     "options": [
+      "modern",
+      "old",
+      "historic",
+      "antique"
+     ],
+     "correct_index": 0,
+     "why": "ancient قديم جداً وضدها modern حديث.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "antonym المتضاد"
+    },
+    {
+     "id": "sec-english-g3-07-x04",
+     "prompt": "أي كلمة تضاد expand في: The city will expand؟",
+     "options": [
+      "extend",
+      "widen",
+      "reduce",
+      "grow"
+     ],
+     "correct_index": 2,
+     "why": "expand يوسّع وضدها reduce يقلّص.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "antonym المتضاد"
+    },
+    {
+     "id": "sec-english-g3-07-x05",
+     "prompt": "أكمل: Clean water is ___ for every village.",
+     "options": [
+      "ordinary",
+      "essential",
+      "rare",
+      "optional"
+     ],
+     "correct_index": 1,
+     "why": "essential تعني ضرورياً جداً وأساسياً.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "essential / crucial"
+    },
+    {
+     "id": "sec-english-g3-07-x06",
+     "prompt": "أي كلمة تحل محل crucial دون تغيير المعنى؟",
+     "options": [
+      "essential",
+      "slight",
+      "unnecessary",
+      "minor"
+     ],
+     "correct_index": 0,
+     "why": "crucial وessential كلاهما ضروري جداً.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "essential / crucial"
+    },
+    {
+     "id": "sec-english-g3-07-x07",
+     "prompt": "تستغرق الرحلة ساعتين تقريباً. أكمل: The journey takes ___ two hours.",
+     "options": [
+      "rarely",
+      "approximately",
+      "exactly never",
+      "suddenly"
+     ],
+     "correct_index": 1,
+     "why": "approximately تعني تقريباً.",
+     "difficulty": "سهل",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "approximately / roughly"
+    },
+    {
+     "id": "sec-english-g3-07-x08",
+     "prompt": "ما أقرب معنى لـroughly في: roughly fifty students attended؟",
+     "options": [
+      "خمسون بالضبط حتماً",
+      "أقل من خمسة",
+      "أكثر من ألف",
+      "تقريباً خمسون"
+     ],
+     "correct_index": 3,
+     "why": "roughly مرادفة approximately بمعنى تقريباً.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "approximately / roughly"
+    },
+    {
+     "id": "sec-english-g3-07-x09",
+     "prompt": "من آثار الأقدام استدللنا أن أحداً مرّ هنا. أي فعل؟",
+     "options": [
+      "We can infer that someone passed here.",
+      "We can conclude the footprints clearly.",
+      "We can conclude someone to here.",
+      "We can infer to pass here tomorrow."
+     ],
+     "correct_index": 0,
+     "why": "infer تعني يستدل من الأدلة.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "conclude / infer"
+    },
+    {
+     "id": "sec-english-g3-07-x10",
+     "prompt": "في ختام العرض تستنتج النتيجة. أي جملة أنسب؟",
+     "options": [
+      "To infer, exercise benefits the body.",
+      "To conclude to exercise benefits.",
+      "To conclude, exercise benefits both body and mind.",
+      "To infer the conclusion benefits."
+     ],
+     "correct_index": 2,
+     "why": "conclude تعني يستنتج أو يختم.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "conclude / infer"
+    },
+    {
+     "id": "sec-english-g3-07-x11",
+     "prompt": "أكمل: The project needs a ___ amount of money.",
+     "options": [
+      "invisible",
+      "tiny",
+      "considerable",
+      "slight"
+     ],
+     "correct_index": 2,
+     "why": "considerable تدل على مقدار كبير.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "significant / considerable"
+    },
+    {
+     "id": "sec-english-g3-07-x12",
+     "prompt": "ما ضد significant في مقدار الأثر؟",
+     "options": [
+      "important",
+      "slight",
+      "major",
+      "considerable"
+     ],
+     "correct_index": 1,
+     "why": "عكس significant وconsiderable هو slight بمعنى طفيف.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "significant / considerable"
+    },
+    {
+     "id": "sec-english-g3-07-x13",
+     "prompt": "أي جملة بمعنى الماء ضروري للحياة؟",
+     "options": [
+      "Water is optional for life.",
+      "Water is roughly for life.",
+      "Water is slight for life.",
+      "Water is necessary for life."
+     ],
+     "correct_index": 3,
+     "why": "necessary وessential تدلان على الضروري الذي لا غنى عنه.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "essential / necessary"
+    },
+    {
+     "id": "sec-english-g3-07-x14",
+     "prompt": "أي زوج مترادفان في المعنى؟",
+     "options": [
+      "expand / reduce",
+      "essential / crucial",
+      "ancient / modern",
+      "begin / finish"
+     ],
+     "correct_index": 1,
+     "why": "الزوج الأول بمعنى ضروري جداً، والبقية متضادات.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "synonym المترادف"
+    },
+    {
+     "id": "sec-english-g3-07-x15",
+     "prompt": "أي زوج متضادان؟",
+     "options": [
+      "approximately / roughly",
+      "essential / necessary",
+      "rapid / fast",
+      "increase / decrease"
+     ],
+     "correct_index": 3,
+     "why": "increase يزيد وdecrease ينقص، فهما متضادان.",
+     "difficulty": "صعب",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "antonym المتضاد"
+    },
+    {
+     "id": "sec-english-g3-07-x16",
+     "prompt": "قرأت أن السماء ملبدة والناس يحملون مظلات، فاستدللت أن المطر قادم. هذا مثال على:",
+     "options": [
+      "synonym المترادف",
+      "conclude بمعنى الختام فقط",
+      "antonym المتضاد",
+      "infer الاستدلال من الأدلة"
+     ],
+     "correct_index": 3,
+     "why": "الاستدلال من قرائن النص هو infer.",
+     "difficulty": "متوسط",
+     "skill": "Vocabulary — المترادفات والمتضادات وكلمات أكاديمية متقدمة للاختبارات - تطبيق",
+     "source": "original_authored",
+     "concept": "conclude / infer"
     }
    ],
    "whiteboard": {
@@ -7421,7 +9219,8 @@
     ],
     "note": "شرح وأمثلة أصلية الصياغة؛ عناوين المواضيع من بنوك المشروع الداخلية فقط.",
     "audit_2026_12_19": "كل سؤال مرتبط بمفهوم مشروح في الدرس (concept)؛ الأسئلة من هيكل المنهج السعودي وموضوع الدرس فقط.",
-    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة."
+    "expansion_2026_12_19": "تغطية كاملة بلا اختصار: أهداف محددة ومفردات بأمثلة وشرح كامل لكل فكرة مع تحقق بعدها وأمثلة لكل نوع مسألة وأخطاء شائعة وتدريبات متدرجة وبطاقات ملخص ومسار مرحلي وملخص وحدة واختبار فصل؛ محتوى أصلي الصياغة.",
+    "expansion_2026_12_23": "أضيف 0 سؤالاً أصلياً جديداً في توسعة 2026-12-23"
    },
    "vocabulary": [
     {

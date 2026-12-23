@@ -85,7 +85,19 @@ plainly:
   of the student's grade, correct fraction/exponent rendering.
 - "One thread" interface: one-step whiteboard, lesson thread, 3-second
   motion-only game introductions with no written instructions.
-- Confidence calibration, full 1,271-question audit, and this judge demo.
+- Confidence calibration, full question audit, and this judge demo.
+- Content expansion (2026-12-23): +1,488 new original questions authored
+  from the curriculum concepts explained in each lesson (16 per lesson,
+  every question concept-tagged and retrieval-audited: 2,742/2,759 return
+  their own lesson first, 2,759/2,759 within top hits), bringing the app
+  to 93 lessons / 2,759 questions (secondary 2,253 + Qudurat 364 +
+  Tahsili 142; demo grade 2nd secondary: 34 lessons / 1,021 questions).
+  Honest scope: this is selected core topics, not the entire Saudi
+  curriculum (estimated need ~10,620 questions; see declaration ledger).
+- Saudi secondary track selection (general / CS & engineering / health &
+  life / sharia / business): the student picks a track at onboarding and
+  sees only that track's subjects on every surface; 1st secondary is the
+  common year with all subjects.
 
 ## Notes on this repository
 

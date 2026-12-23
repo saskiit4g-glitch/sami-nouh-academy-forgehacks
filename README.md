@@ -1,5 +1,9 @@
 # Sami Nouh Academy — ForgeHacks December 2026
 
+> 🚧 **Work in progress during the hackathon week** — features are being
+> added daily until submission on Dec 26. This is a live build, not a
+> final product.
+
 **Judge demo:** https://saskiit4g-glitch.github.io/sami-nouh-academy-forgehacks/?demo=judge
 
 ## The problem

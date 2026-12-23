@@ -35,7 +35,14 @@
   <title>أكاديمية سامي نوح</title>
   <link rel="manifest" href="manifest.json">
 </head>
-<body>
+<body style="margin:0;background:#172554">
+  <div id="app-loading" style="position:fixed;inset:0;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:linear-gradient(160deg,#172554,#1D4ED8);color:#fff;font-family:system-ui,sans-serif">
+    <div style="font-size:44px">🐬</div>
+    <div style="font-weight:900;font-size:20px">أكاديمية سامي نوح</div>
+    <div style="width:42px;height:42px;border:4px solid rgba(255,255,255,.3);border-top-color:#F59E0B;border-radius:50%;animation:spin 0.9s linear infinite"></div>
+    <div style="opacity:.85">الدولفين يجهّز أكاديميتك…</div>
+  </div>
+  <style>@keyframes spin{to{transform:rotate(360deg)}}</style>
   <!--
     flutter_bootstrap.js مخصص في هذا المشروع: يضبط useLocalCanvasKit
     وcanvasKitBaseUrl على المجلد المحلي حتى يكون البناء مكتفياً ذاتياً

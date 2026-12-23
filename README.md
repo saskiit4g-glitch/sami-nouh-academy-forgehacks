@@ -63,8 +63,12 @@ ForgeHacks rules require stating what existed before the event. Here it is,
 plainly:
 
 **Existed before the hackathon (not hackathon work):**
-- Sami Nouh Academy itself: 93 original lessons / 1,271 questions, every
-  question tagged with a concept explained in its lesson.
+- Sami Nouh Academy itself: 93 original lessons / 1,271 multiple-choice
+  questions in total across the whole app — secondary school 1,053 +
+  Qudurat aptitude 156 + Tahsili 62 (not the entire Saudi curriculum, and
+  not one grade: the demo grade, 2nd secondary, has 34 lessons / 477
+  questions). Every question is tagged with a concept explained in its
+  lesson.
 - The base smart-teacher layer, built on the morning of 2026-12-20 before
   the official build start (20:00 Riyadh): per-concept BKT mastery tracking,
   local BM25 search over the lessons, and next-lesson recommendation.

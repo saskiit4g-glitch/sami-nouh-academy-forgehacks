@@ -1,0 +1,3458 @@
+{
+  "meta": {
+    "project": "أكاديمية سامي نوح",
+    "made_by": "Sami Nouh",
+    "total_games": 100,
+    "language_first": "العربية",
+    "rules": {
+      "gems": "جواهر مجانية تُكتسب باللعب فقط، بدون شحن أو شراء",
+      "xp": "XP لا ينخفض أبدًا ولا يرجع الطالب للبداية",
+      "hidden_solutions": "الحلول والشروح معزولة في hidden_solution/hidden_explanation وتظهر فقط عند الخطأ أو زر لماذا؟ أو المحادثة الذكية",
+      "grade_isolation": "كل لعبة تسحب أسئلة صف الطالب ومنهجه فقط (stage/grade/subject/skill_tag)",
+      "dolphin": "الدلفين الملكي لواجهة الدخول فقط وليس لاعبًا ولا من المعلمين الـ13"
+    },
+    "category_distribution": {
+      "رياضيات": 10,
+      "فيزياء": 8,
+      "كيمياء": 8,
+      "أحياء وعلوم": 10,
+      "برمجة وذكاء اصطناعي": 12,
+      "قدرات وتحصيلي": 8,
+      "طب وصحة": 6,
+      "شريعة": 5,
+      "لغات عالمية": 10,
+      "لغتي وعربي": 6,
+      "اجتماعيات وتاريخ وجغرافيا": 6,
+      "إدارة وقانون": 4,
+      "هندسة": 4,
+      "ألعاب عامة وتحديات عالمية": 3
+    }
+  },
+  "games": [
+    {
+      "id": "game_001",
+      "name_ar": "جسر المعادلات",
+      "name_en": "Equation Bridge",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يبني الطالب جسرًا بقطع تحمل قيمًا، ولا تثبت القطعة إلا إذا وازنت طرفي المعادلة المعروضة على ضفتي النهر",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "معادلة/قيمة مجهولة",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "CustomPainter bridge with Draggable tiles | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_002",
+      "name_ar": "صياد الكسور",
+      "name_en": "Fraction Hunter",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "ابتدائي"
+      ],
+      "mechanic": "تطفو فقاعات تحمل كسورًا ويصطاد الطالب فقط الكسور المكافئة للكسر الهدف قبل انفجار الفقاعات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "كسر مكافئ",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Stack with animated bubbles | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_003",
+      "name_ar": "برج الأعداد الأولية",
+      "name_en": "Prime Tower",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يرصّ الطالب طوابق برج بأعداد أولية تصاعديًا، وأي عدد مركّب يُسقط الطابق العلوي دون خصم XP",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "ترتيب أعداد",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "ReorderableListView tower | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_004",
+      "name_ar": "سباق خط الأعداد",
+      "name_en": "Number Line Race",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يحرّك الطالب عدّاءً على خط أعداد بقفزات موجبة وسالبة للوصول لهدف، مع رياح تغيّر القفزة كل جولة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "أعداد صحيحة",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Slider + animated runner | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_005",
+      "name_ar": "مهندس المساحات",
+      "name_en": "Area Architect",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يرسم الطالب مستطيلات على شبكة لتحقيق مساحة ومحيط مطلوبين بميزانية سياج محدودة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مساحة ومحيط",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "GridView drawing canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_006",
+      "name_ar": "تحدي الاحتمالات",
+      "name_en": "Probability Challenge",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات",
+        "إحصاء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يتنبأ الطالب بنتيجة رمي نرد وبطاقات ثم يقارن التكرار التجريبي بالاحتمال النظري في رسم حي",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، إحصاء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "احتمالات",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "fl_chart live histogram | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_007",
+      "name_ar": "مطاردة الدوال",
+      "name_en": "Function Chase",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يعدّل الطالب معاملات دالة تربيعية بمنزلقات ليلحق منحنى بمركبة متحركة ويلمسها في نقطة الهدف",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "دوال ورسوم",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "CustomPainter graph + sliders | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_008",
+      "name_ar": "خزنة النسب",
+      "name_en": "Ratio Vault",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات"
+      ],
+      "stages": [
+        "متوسط"
+      ],
+      "mechanic": "يفتح الطالب خزنة بضبط ثلاث عجلات على نسبة متناسبة مع وصفة/خريطة معطاة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تناسب ونسب",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Rotating dial widgets | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_009",
+      "name_ar": "مثلثات الإنقاذ",
+      "name_en": "Triangle Rescue",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات",
+        "هندسة"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يطلق الطالب حبل إنقاذ بزاوية وطول يحسبهما بفيثاغورس والنسب المثلثية للوصول لمحاصَر",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، هندسة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "فيثاغورس ومثلثات",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Canvas angle launcher | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_010",
+      "name_ar": "سوق الأسهم الرياضي",
+      "name_en": "Math Market",
+      "category": "رياضيات",
+      "subjects": [
+        "رياضيات",
+        "إدارة"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يدير الطالب محفظة افتراضية بأسهم أسعارها دوال خطية، ويشتري/يبيع بناء على حساب الميل ونقطة التعادل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد رياضيات، إدارة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "دوال خطية تطبيقية",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Line chart trading panel | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_011",
+      "name_ar": "مدفع المقذوفات",
+      "name_en": "Projectile Cannon",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يضبط الطالب زاوية وسرعة قذيفة لإصابة هدف، مع جاذبية كواكب مختلفة كل مستوى",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حركة مقذوفات",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Physics canvas simulation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_012",
+      "name_ar": "مختبر الدوائر",
+      "name_en": "Circuit Lab",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يوصل الطالب بطاريات ومقاومات ومصابيح على لوحة، ويضيء المصباح فقط عند صحة قانون أوم والتوصيل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "كهرباء وأوم",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Drag-drop circuit board | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_013",
+      "name_ar": "عدسة الضوء",
+      "name_en": "Light Lens",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يحرّك الطالب عدسة ومرآة لتركيز شعاع على حساس، مع انكسار وانعكاس مرسوم لحظيًا",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "بصريات",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Ray tracing CustomPainter | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_014",
+      "name_ar": "ميزان العزوم",
+      "name_en": "Torque Balance",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يضع الطالب أثقالًا على ذراعي رافعة لتحقيق اتزان العزم قبل ميلان المنصة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "عزم واتزان",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Animated seesaw | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_015",
+      "name_ar": "موجات الزلزال",
+      "name_en": "Wave Rider",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء",
+        "علوم"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يضبط الطالب التردد والسعة لمطابقة موجة هدف وإلغاء موجة مضادة بالتداخل الهدّام",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، علوم، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "موجات",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Waveform painter | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_016",
+      "name_ar": "سباق الاحتكاك",
+      "name_en": "Friction Race",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يختار الطالب سطحًا وكتلة وقوة دفع لسيارة، ويتنبأ بمسافة التوقف قبل التجربة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "احتكاك وحركة",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Side-scroller simulation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_017",
+      "name_ar": "محطة الطاقة",
+      "name_en": "Energy Plant",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يحوّل الطالب طاقة وضع/حركة/حرارية عبر محطات بأقل فقد، موازنًا معادلات الحفظ",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "طاقة وشغل",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Node flow diagram | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_018",
+      "name_ar": "مغناطيس المدار",
+      "name_en": "Magnetic Orbit",
+      "category": "فيزياء",
+      "subjects": [
+        "فيزياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يوجّه الطالب جسيمًا مشحونًا بمجالات مغناطيسية ليدور في مسار دائري دون اصطدام",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فيزياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "كهرومغناطيسية",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Particle canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_019",
+      "name_ar": "موازنة المعادلات",
+      "name_en": "Equation Balancer",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يضيف الطالب معاملات أمام مركبات على ميزان ذرات حتى تتساوى الذرات في الطرفين",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "وزن معادلات",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Atom counter balance | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_020",
+      "name_ar": "جدول العناصر الصياد",
+      "name_en": "Element Hunter",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "تومض بطاقة خاصية عنصر ويصطاد الطالب رمزه من الجدول الدوري قبل انتهاء المؤقت",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "جدول دوري",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Periodic table grid | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_021",
+      "name_ar": "مختبر الأحماض",
+      "name_en": "Acid Lab",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يقطّر الطالب حمضًا على قاعدة بقطّارة ويوقف عند نقطة التعادل حسب لون الكاشف وpH",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "أحماض وقواعد",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Titration animation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_022",
+      "name_ar": "بناء الجزيئات",
+      "name_en": "Molecule Builder",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يركّب الطالب ذرات بروابط أحادية/ثنائية لبناء جزيء مطلوب بصيغة بنائية صحيحة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "روابط وجزيئات",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Drag atoms canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_023",
+      "name_ar": "مولات السوق",
+      "name_en": "Mole Market",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يشتري الطالب كتلًا من مواد لتحقيق عدد مولات/جسيمات مطلوب بميزانية دقيقة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مول وكتلة مولية",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Shop cart calculator | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_024",
+      "name_ar": "تفاعل متسلسل",
+      "name_en": "Chain Reaction",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يرتّب الطالب خطوات آلية تفاعل وبطاقات طاقة تنشيط لتشغيل سلسلة دون توقف",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حركية كيميائية",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Sequence cards | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_025",
+      "name_ar": "أكسدة واختزال",
+      "name_en": "Redox Duel",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "ينقل الطالب إلكترونات بين أيونات في مبارزة، ويحدد العامل المؤكسد والمختزل كل نقلة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "أكسدة واختزال",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Electron transfer animation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_026",
+      "name_ar": "كشف المجهول",
+      "name_en": "Unknown Compound",
+      "category": "كيمياء",
+      "subjects": [
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يختار الطالب كواشف اختبار متتابعة لاستنتاج مركب مجهول من تغيرات اللون والراسب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تحليل نوعي",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Decision tree lab | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_027",
+      "name_ar": "خريطة الخلية",
+      "name_en": "Cell Map",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "علوم"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يسحب الطالب عضيات إلى مواضعها في خلية نباتية/حيوانية، وتعمل الخلية عند اكتمال الوظائف",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، علوم، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "خلية وعضيات",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Drag-drop cell diagram | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_028",
+      "name_ar": "سلسلة الغذاء",
+      "name_en": "Food Web",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "علوم"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يربط الطالب كائنات بأسهم طاقة، وينهار النظام إذا أخطأ اتجاه سهم واحد",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، علوم، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "بيئة وغذاء",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Graph arrows canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_029",
+      "name_ar": "شيفرة DNA",
+      "name_en": "DNA Code",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يبني الطالب الشريط المكمل وينسخ mRNA ثم يترجم كودونات لبروتين مطلوب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "وراثة جزيئية",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Base pairing tiles | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_030",
+      "name_ar": "قلب النابض",
+      "name_en": "Beating Heart",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "طب"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يوجّه الطالب قطرة دم عبر حجرات القلب والصمامات بالترتيب الصحيح للدورة الدموية",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، طب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "جهاز دوري",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Animated heart path | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_031",
+      "name_ar": "تصنيف الكائنات",
+      "name_en": "Species Sorter",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "علوم"
+      ],
+      "stages": [
+        "متوسط"
+      ],
+      "mechanic": "تتساقط بطاقات كائنات ويفرزها الطالب في ممالك/شعب قبل امتلاء الأعمدة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، علوم، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تصنيف حيوي",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Falling cards sorter | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_032",
+      "name_ar": "مختبر الإنزيمات",
+      "name_en": "Enzyme Lab",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "كيمياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يضبط الطالب حرارة وpH لمطابقة شكل إنزيم وركيزة وقياس سرعة التفاعل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، كيمياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إنزيمات",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Lock-key animation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_033",
+      "name_ar": "رحلة الماء",
+      "name_en": "Water Cycle",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "علوم",
+        "جغرافيا"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يقود الطالب قطرة ماء عبر تبخر وتكاثف وهطول وتجمع باختيار المسار الصحيح كل مرحلة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد علوم، جغرافيا، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "دورة الماء",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Path adventure map | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_034",
+      "name_ar": "بركان الأرض",
+      "name_en": "Earth Layers",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "علوم",
+        "جيولوجيا"
+      ],
+      "stages": [
+        "متوسط"
+      ],
+      "mechanic": "يحفر الطالب طبقات الأرض ويطابق صخورًا ومعادن بطبقاتها وعمقها قبل ثوران بركان",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد علوم، جيولوجيا، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "جيولوجيا",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Digging layers game | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_035",
+      "name_ar": "طقس الغد",
+      "name_en": "Weather Forecaster",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "علوم"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يقرأ الطالب خرائط ضغط ورياح ورطوبة ويصدر نشرة طقس لمدينة سعودية",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد علوم، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "طقس ومناخ",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Weather map panel | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_036",
+      "name_ar": "مناعة الجسم",
+      "name_en": "Immune Defense",
+      "category": "أحياء وعلوم",
+      "subjects": [
+        "أحياء",
+        "طب"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "ينشر الطالب خلايا مناعية وأجسامًا مضادة على مسارات لصد فيروسات بأنواع مستضدات مختلفة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أحياء، طب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مناعة",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Tower defense lanes | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_037",
+      "name_ar": "روبوت المتاهة",
+      "name_en": "Maze Robot",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة",
+        "حاسب"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يرتّب الطالب كتل أوامر حركية وحلقات لقيادة روبوت في متاهة بأقل خطوات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، حاسب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "خوارزميات وكتل",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Block coding editor | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_038",
+      "name_ar": "صياد الأخطاء",
+      "name_en": "Bug Hunter",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يظهر كود قصير ويضغط الطالب السطر الخاطئ ثم يختار إصلاحه قبل هروب الحشرة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تصحيح كود",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Code viewer tap line | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_039",
+      "name_ar": "بناء الخوارزمية",
+      "name_en": "Algorithm Builder",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة",
+        "حاسب"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يرتّب الطالب خطوات خوارزمية بحث/فرز ويشغّل محاكاة مرئية لعدد المقارنات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، حاسب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "فرز وبحث",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Array bars simulation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_040",
+      "name_ar": "مدرّب النموذج",
+      "name_en": "Model Trainer",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "ذكاء اصطناعي"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يعلّم الطالب نموذج تصنيف بصور/نقاط، ويرى حدود القرار والدقة تتغير مع بيانات التدريب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ذكاء اصطناعي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تعلم آلة",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Scatter plot trainer | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_041",
+      "name_ar": "شبكة عصبية حية",
+      "name_en": "Neural Net Live",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "ذكاء اصطناعي"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يضبط الطالب أوزانًا وطبقات مخفية لتمرير إشارة شبكة عصبية وتحقيق مخرج هدف",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ذكاء اصطناعي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "شبكات عصبية",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Node graph editor | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_042",
+      "name_ar": "مترجم البرومبت",
+      "name_en": "Prompt Engineer",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "ذكاء اصطناعي"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يبني الطالب برومبت من بطاقات دور وسياق وقيود ومثال، ويقيّم الناتج بمعايير جودة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ذكاء اصطناعي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "هندسة برومبت",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Card builder + rubric | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_043",
+      "name_ar": "قاعدة البيانات المحقق",
+      "name_en": "SQL Detective",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة",
+        "قواعد بيانات"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يكتب الطالب استعلام SQL بقطع جاهزة لحل قضية من جداول مترابطة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، قواعد بيانات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "SQL",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Query builder tables | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_044",
+      "name_ar": "حارس الأمن السيبراني",
+      "name_en": "Cyber Guardian",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "أمن سيبراني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يفحص الطالب رسائل وروابط وكلمات مرور ويصنفها آمنة/تصيد مع تبرير العلامات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد أمن سيبراني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "أمن معلومات",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Inbox triage | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_045",
+      "name_ar": "مصنع الدوال",
+      "name_en": "Function Factory",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يدخل الطالب قيمًا في آلات دوال متسلسلة ويتنبأ بالمخرج ويصلح آلة معطلة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "دوال برمجية",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Pipeline machines | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_046",
+      "name_ar": "هياكل البيانات البرج",
+      "name_en": "Data Structures Tower",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "برمجة"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يدفع الطالب عناصر في مكدس/طابور/شجرة ويستخرجها بترتيب العملية المطلوبة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد برمجة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "هياكل بيانات",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Stack/queue animation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_047",
+      "name_ar": "رؤية الحاسوب",
+      "name_en": "Vision Quest",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "ذكاء اصطناعي"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يرسم الطالب صناديق حول أجسام في صورة ويصنفها، وتقارن النتيجة بحدود مرجعية",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ذكاء اصطناعي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "رؤية حاسوب",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Image annotation canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_048",
+      "name_ar": "وكيل ذكي",
+      "name_en": "Smart Agent",
+      "category": "برمجة وذكاء اصطناعي",
+      "subjects": [
+        "ذكاء اصطناعي"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يبرمج الطالب قواعد إذا-عندئذ لوكيل يجمع موارد في بيئة متغيرة ويتجنب عوائق",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ذكاء اصطناعي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "وكلاء أذكياء",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Grid world agent | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_049",
+      "name_ar": "سباق التناظر اللفظي",
+      "name_en": "Analogy Race",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات لفظي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يختار الطالب زوج كلمات بنفس علاقة الزوج الأول، وتتقدم سيارته مع كل علاقة صحيحة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات لفظي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تناظر لفظي",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Race track choices | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_050",
+      "name_ar": "إكمال الجمل الخاطف",
+      "name_en": "Sentence Sprint",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات لفظي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "تظهر جملة ناقصة بفراغين ويكملها الطالب بزوج كلمات متناسق قبل نفاد الشريط",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات لفظي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إكمال جمل",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Timed fill blanks | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_051",
+      "name_ar": "استيعاب المقروء المحقق",
+      "name_en": "Reading Detective",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات لفظي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يظلل الطالب دليل الإجابة داخل فقرة ثم يختار الاستنتاج، ولا تُقبل إجابة بلا دليل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات لفظي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "استيعاب مقروء",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Highlight text reader | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_052",
+      "name_ar": "مقارنات الكمي",
+      "name_en": "Quant Compare",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات كمي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يقارن الطالب قيمتين في ميزان ويختار أكبر/أصغر/متساوٍ/لا يمكن التحديد بسرعة متزايدة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات كمي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مقارنة كمية",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Balance scale choices | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_053",
+      "name_ar": "أنماط الأعداد",
+      "name_en": "Number Patterns",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات كمي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يكمل الطالب متتالية باكتشاف قاعدة خفية تتبدل كل جولة بين ضرب وجمع وتناوب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات كمي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "متتاليات",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Pattern tiles | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_054",
+      "name_ar": "هندسة القدرات",
+      "name_en": "Qudrat Geometry",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات كمي",
+        "رياضيات"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يحل الطالب زوايا ومساحات أشكال مركبة بسحب خطوط مساعدة على الشكل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات كمي، رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "هندسة كمية",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Interactive geometry | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_055",
+      "name_ar": "تحصيلي خاطف",
+      "name_en": "Tahsili Blitz",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "تحصيلي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "أسئلة مختلطة فيزياء وكيمياء وأحياء ورياضيات بمؤقت امتحان ونسبة متوقعة تتحدث لحظيًا",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد تحصيلي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تحصيلي مختلط",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Mock exam timer | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_056",
+      "name_ar": "خطأ سياقي الصياد",
+      "name_en": "Context Error",
+      "category": "قدرات وتحصيلي",
+      "subjects": [
+        "قدرات لفظي"
+      ],
+      "stages": [
+        "ثانوي"
+      ],
+      "mechanic": "يضغط الطالب الكلمة الشاذة سياقيًا في جملة ثم يختار بديلها الأنسب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قدرات لفظي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "خطأ سياقي",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Tap word in sentence | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_057",
+      "name_ar": "تشخيص الحالة",
+      "name_en": "Case Diagnosis",
+      "category": "طب وصحة",
+      "subjects": [
+        "طب"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يطلب الطالب فحوصات بميزانية نقاط ويستبعد تشخيصات تفريقية حتى يصل للتشخيص الأرجح",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد طب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تشخيص تفريقي",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Case file panel | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_058",
+      "name_ar": "خريطة الجسم",
+      "name_en": "Body Atlas",
+      "category": "طب وصحة",
+      "subjects": [
+        "طب",
+        "أحياء"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يضغط الطالب موضع عضو/عصب/عضلة على نموذج جسم ثلاثي الطبقات حسب الاسم المطلوب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد طب، أحياء، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تشريح",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Layered body map | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_059",
+      "name_ar": "جرعة الدواء",
+      "name_en": "Dose Calculator",
+      "category": "طب وصحة",
+      "subjects": [
+        "صيدلة",
+        "تمريض"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يحسب الطالب جرعة حسب وزن المريض وتركيز المحلول ويضبط مضخة تسريب آمنة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد صيدلة، تمريض، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حساب جرعات",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Infusion pump dial | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_060",
+      "name_ar": "فرز الطوارئ",
+      "name_en": "ER Triage",
+      "category": "طب وصحة",
+      "subjects": [
+        "طب",
+        "تمريض"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يفرز الطالب مرضى واردين بألوان أولوية حسب علامات حيوية وشكوى في وقت محدود",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد طب، تمريض، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "فرز طوارئ",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Patient queue cards | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_061",
+      "name_ar": "قراءة تخطيط القلب",
+      "name_en": "ECG Reader",
+      "category": "طب وصحة",
+      "subjects": [
+        "طب"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يحدد الطالب موجات وفواصل على شريط ECG متحرك ويصنف اضطراب النظم",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد طب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تخطيط قلب",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "ECG strip canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_062",
+      "name_ar": "مختبر الدم",
+      "name_en": "Blood Lab",
+      "category": "طب وصحة",
+      "subjects": [
+        "مختبرات",
+        "طب"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يفسر الطالب قيم CBC وكيمياء دم ويعلّم القيم الشاذة ويربطها بحالة محتملة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد مختبرات، طب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تحاليل مخبرية",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Lab results table | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_063",
+      "name_ar": "رحلة السيرة",
+      "name_en": "Seerah Journey",
+      "category": "شريعة",
+      "subjects": [
+        "سيرة",
+        "دراسات إسلامية"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يسافر الطالب على خريطة أحداث السيرة ويرتب الوقائع زمنيًا ويجيب عند كل محطة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد سيرة، دراسات إسلامية، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "سيرة نبوية",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Timeline map | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_064",
+      "name_ar": "أحكام التجويد الصوتية",
+      "name_en": "Tajweed Echo",
+      "category": "شريعة",
+      "subjects": [
+        "قرآن وتجويد"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يستمع الطالب لتلاوة ويحدد موضع حكم تجويدي مظلل في الآية ونوعه",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قرآن وتجويد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تجويد",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Audio + highlighted verse | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_065",
+      "name_ar": "فقه العبادات التطبيقي",
+      "name_en": "Fiqh Scenarios",
+      "category": "شريعة",
+      "subjects": [
+        "فقه"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يواجه الطالب مواقف وضوء وصلاة وصيام ويختار الحكم مع الدليل من بطاقات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فقه، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "فقه تطبيقي",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Scenario cards | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_066",
+      "name_ar": "حفظ ومراجعة متباعدة",
+      "name_en": "Hifz Ladder",
+      "category": "شريعة",
+      "subjects": [
+        "قرآن"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "تختفي كلمات آية تدريجيًا ويكملها الطالب من الذاكرة، وتعود الآيات الضعيفة بتكرار متباعد",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قرآن، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حفظ قرآن",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Fading words recall | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_067",
+      "name_ar": "ميراث الأسهم",
+      "name_en": "Inheritance Shares",
+      "category": "شريعة",
+      "subjects": [
+        "فقه",
+        "رياضيات"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يوزع الطالب تركة على ورثة بأسهم كسرية على مخطط عائلي ويتحقق من مجموع الأسهم",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فقه، رياضيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مواريث",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Family tree fractions | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_068",
+      "name_ar": "مطعم إنجليزي",
+      "name_en": "English Restaurant",
+      "category": "لغات عالمية",
+      "subjects": [
+        "إنجليزي"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يطلب الطالب طعامًا بحوار صوتي/نصي مع نادل افتراضي ويصلح أخطاء القواعد ليتقدم الطلب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إنجليزي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "محادثة إنجليزية",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Dialogue scene | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_069",
+      "name_ar": "بناء جملة إنجليزية",
+      "name_en": "Sentence Builder EN",
+      "category": "لغات عالمية",
+      "subjects": [
+        "إنجليزي"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يرتّب الطالب كلمات مبعثرة في جملة صحيحة زمنيًا قبل سقوطها في نهر الكلمات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إنجليزي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "قواعد إنجليزية",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Word tiles river | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_070",
+      "name_ar": "حروف صينية",
+      "name_en": "Hanzi Painter",
+      "category": "لغات عالمية",
+      "subjects": [
+        "صيني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يرسم الطالب خطوط حرف صيني بالترتيب الصحيح على شبكة ويطابق معناه ونطقه",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد صيني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حروف صينية",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Stroke canvas | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_071",
+      "name_ar": "كانا يابانية",
+      "name_en": "Kana Dash",
+      "category": "لغات عالمية",
+      "subjects": [
+        "ياباني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "تطير رموز هيراغانا/كاتاكانا ويصطاد الطالب الرمز المقابل للصوت المطلوب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ياباني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "كانا يابانية",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Flying symbols | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_072",
+      "name_ar": "أدوات ألمانية",
+      "name_en": "German Articles",
+      "category": "لغات عالمية",
+      "subjects": [
+        "ألماني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يفرز الطالب أسماء ألمانية في سلال der/die/das حسب الجنس والحالة الإعرابية",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ألماني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "قواعد ألمانية",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Three baskets sorter | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_073",
+      "name_ar": "مقهى فرنسي",
+      "name_en": "French Café",
+      "category": "لغات عالمية",
+      "subjects": [
+        "فرنسي"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يدير الطالب حوار مقهى فرنسيًا باختيار ردود وتصريف أفعال في سياق اجتماعي",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد فرنسي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "محادثة فرنسية",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Dialogue scene FR | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_074",
+      "name_ar": "سوق إسباني",
+      "name_en": "Spanish Market",
+      "category": "لغات عالمية",
+      "subjects": [
+        "إسباني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يتفاوض الطالب على أسعار بضائع بالإسبانية بأعداد وأفعال شراء في سوق افتراضي",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إسباني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "محادثة إسبانية",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Market negotiation | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_075",
+      "name_ar": "هانغول كوري",
+      "name_en": "Hangul Blocks",
+      "category": "لغات عالمية",
+      "subjects": [
+        "كوري"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يركّب الطالب مقاطع هانغول من حروف أولية ووسطى ونهائية لتكوين كلمة منطوقة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كوري، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "هانغول كوري",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Syllable block builder | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_076",
+      "name_ar": "مفردات العالم",
+      "name_en": "World Vocab Duel",
+      "category": "لغات عالمية",
+      "subjects": [
+        "إنجليزي",
+        "فرنسي",
+        "إسباني",
+        "ألماني"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "مبارزة سرعة: صورة تظهر ويختار الطالب اسمها بلغة الهدف قبل خصم افتراضي",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إنجليزي، فرنسي، إسباني، ألماني، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مفردات مصورة",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Picture duel timer | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_077",
+      "name_ar": "نطق وصدى",
+      "name_en": "Pronunciation Echo",
+      "category": "لغات عالمية",
+      "subjects": [
+        "إنجليزي",
+        "صيني",
+        "ياباني",
+        "كوري"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "ينطق الطالب عبارة ويقارن التطبيق نطقه بموجة صوتية ويبرز المقاطع الخاطئة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إنجليزي، صيني، ياباني، كوري، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "نطق لغات",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Speech waveform | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_078",
+      "name_ar": "إعراب الجملة",
+      "name_en": "Irab Master",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "لغتي",
+        "نحو"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يضغط الطالب كل كلمة في جملة ويختار موقعها الإعرابي وعلامته على مخطط شجري",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد لغتي، نحو، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "نحو وإعراب",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Sentence tree | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_079",
+      "name_ar": "بلاغة الصور",
+      "name_en": "Rhetoric Gallery",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "بلاغة"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يطابق الطالب أبياتًا بصور بلاغية تشبيه واستعارة وكناية ويشرح وجه الشبه",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد بلاغة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "بلاغة",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Poetry cards gallery | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_080",
+      "name_ar": "إملاء الصحراء",
+      "name_en": "Spelling Desert",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "إملاء",
+        "لغتي"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يعبر الطالب واحات باختيار الهمزة/التاء الصحيحة في كلمات داخل جمل",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إملاء، لغتي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إملاء",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Desert path choices | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_081",
+      "name_ar": "كنز المفردات العربية",
+      "name_en": "Arabic Vocab Treasure",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "لغتي"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يفتح الطالب صناديق كنز بمطابقة كلمة بمرادفها وضدها واستعمالها في جملة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد لغتي، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مفردات عربية",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Treasure chests | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_082",
+      "name_ar": "شاعر الوزن",
+      "name_en": "Poetry Meter",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "عروض",
+        "أدب"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يقطّع الطالب بيت شعر لمقاطع صوتية ويحدد البحر الشعري من نمط التفعيلات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد عروض، أدب، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "عروض وشعر",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Meter tapping | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_083",
+      "name_ar": "قارئ القصة",
+      "name_en": "Story Reader",
+      "category": "لغتي وعربي",
+      "subjects": [
+        "لغتي",
+        "قراءة"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يقرأ الطالب قصة قصيرة ويتنبأ بالأحداث ويجيب عن فهم واستنتاج عند نقاط توقف",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد لغتي، قراءة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "فهم قرائي",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Interactive story | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_084",
+      "name_ar": "خريطة المملكة",
+      "name_en": "Saudi Map Quest",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "اجتماعيات",
+        "جغرافيا"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يحدد الطالب مناطق ومدنًا ومعالم سعودية على خريطة صامتة بمستويات تقريب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد اجتماعيات، جغرافيا، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "جغرافيا السعودية",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Map tap regions | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_085",
+      "name_ar": "خط زمني تاريخي",
+      "name_en": "History Timeline",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "تاريخ"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يرتّب الطالب أحداثًا تاريخية على خط زمني ويضع كل حدث في عصره الصحيح",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد تاريخ، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تاريخ",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Drag timeline | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_086",
+      "name_ar": "عواصم العالم",
+      "name_en": "World Capitals",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "جغرافيا"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يدير الطالب كرة أرضية ويضغط موقع دولة/عاصمة مطلوبة قبل انتهاء الوقود",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد جغرافيا، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "جغرافيا عالمية",
+      "xp_reward": 15,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "3D globe tap | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_087",
+      "name_ar": "مواطنة وقيم",
+      "name_en": "Citizenship Choices",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "اجتماعيات"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط"
+      ],
+      "mechanic": "يواجه الطالب مواقف مدرسية ومجتمعية ويختار تصرفًا مسؤولًا ويرى أثره على المجتمع",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد اجتماعيات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تربية وطنية",
+      "xp_reward": 20,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Scenario branching | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_088",
+      "name_ar": "كنوز الحضارات",
+      "name_en": "Civilizations Treasure",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "تاريخ"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "ينقّب الطالب في موقع أثري ويطابق قطعًا بحضاراتها واستعمالاتها",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد تاريخ، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "حضارات",
+      "xp_reward": 25,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Excavation grid | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_089",
+      "name_ar": "اقتصاد الموارد",
+      "name_en": "Resource Economy",
+      "category": "اجتماعيات وتاريخ وجغرافيا",
+      "subjects": [
+        "جغرافيا",
+        "اقتصاد"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يوزع الطالب موارد ماء وطاقة وأرض على مدن لتحقيق تنمية متوازنة بلا هدر",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد جغرافيا، اقتصاد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "موارد وتنمية",
+      "xp_reward": 30,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Resource allocation map | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_090",
+      "name_ar": "مدير الشركة",
+      "name_en": "Company Manager",
+      "category": "إدارة وقانون",
+      "subjects": [
+        "إدارة أعمال"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يدير الطالب شركة افتراضية بقرارات تسويق وتوظيف وتسعير وتظهر النتائج في مؤشرات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إدارة أعمال، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إدارة",
+      "xp_reward": 10,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Business dashboard sim | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_091",
+      "name_ar": "محكمة صورية",
+      "name_en": "Mock Court",
+      "category": "إدارة وقانون",
+      "subjects": [
+        "قانون"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يبني الطالب حجة قانونية ببطاقات وقائع ونصوص ويرد على دفوع خصم في جلسة محاكاة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قانون، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "قانون ومرافعة",
+      "xp_reward": 15,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "Court argument cards | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_092",
+      "name_ar": "ميزانية الأسرة",
+      "name_en": "Family Budget",
+      "category": "إدارة وقانون",
+      "subjects": [
+        "إدارة",
+        "اقتصاد"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي"
+      ],
+      "mechanic": "يوزع الطالب دخلًا شهريًا على بنود وادخار ويواجه مصروفات طارئة دون عجز",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد إدارة، اقتصاد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "ثقافة مالية",
+      "xp_reward": 20,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "Budget sliders | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_093",
+      "name_ar": "عقود ذكية قانونية",
+      "name_en": "Contract Builder",
+      "category": "إدارة وقانون",
+      "subjects": [
+        "قانون"
+      ],
+      "stages": [
+        "جامعة"
+      ],
+      "mechanic": "يركّب الطالب بنود عقد صحيح ويكشف البند الباطل/المخالف للنظام السعودي",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد قانون، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "عقود",
+      "xp_reward": 25,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Contract clauses builder | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_094",
+      "name_ar": "جسر الهندسة",
+      "name_en": "Bridge Engineer",
+      "category": "هندسة",
+      "subjects": [
+        "هندسة مدنية"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يصمم الطالب جسرًا بعوارض ومثلثات ضمن ميزانية ويختبره بحمولة شاحنات محاكاة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد هندسة مدنية، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إنشاءات",
+      "xp_reward": 30,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Bridge truss simulator | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_095",
+      "name_ar": "دائرة إلكترونية",
+      "name_en": "Electronics Bench",
+      "category": "هندسة",
+      "subjects": [
+        "هندسة كهربائية"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يركّب الطالب مقاومات وLED وترانزستور على لوحة تجارب ويقيس جهدًا وتيارًا",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد هندسة كهربائية، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "إلكترونيات",
+      "xp_reward": 10,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 8,
+      "flutter_widget_hint": "Breadboard simulator | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_096",
+      "name_ar": "روبوت ميكاترونكس",
+      "name_en": "Mechatronics Bot",
+      "category": "هندسة",
+      "subjects": [
+        "ميكاترونكس",
+        "روبوتات"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يضبط الطالب حساسات ومحركات روبوت لتتبع خط وتجنب عوائق بمعاملات تحكم",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد ميكاترونكس، روبوتات، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تحكم وروبوتات",
+      "xp_reward": 15,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 3,
+      "flutter_widget_hint": "Line follower sim | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_097",
+      "name_ar": "مدينة مستدامة",
+      "name_en": "Sustainable City",
+      "category": "هندسة",
+      "subjects": [
+        "هندسة معمارية",
+        "بيئة"
+      ],
+      "stages": [
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يخطط الطالب حيًا بألواح شمسية ومساحات خضراء ومواصلات بموازنة تكلفة وانبعاثات",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد هندسة معمارية، بيئة، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تخطيط مستدام",
+      "xp_reward": 20,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 4,
+      "flutter_widget_hint": "City grid planner | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_098",
+      "name_ar": "تحدي الكرة الأرضية 360",
+      "name_en": "Globe Challenge 360",
+      "category": "ألعاب عامة وتحديات عالمية",
+      "subjects": [
+        "كل المواد"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يدير الطالب كرة أرضية 360° ويتنافس عالميًا في أسئلة من منهجه على دول يفتحها بالتقدم، مع لوحة صدارة دولية",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كل المواد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "أسئلة منهج مختلطة",
+      "xp_reward": 25,
+      "gems_reward": 3,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 5,
+      "flutter_widget_hint": "3D globe + leaderboard | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_099",
+      "name_ar": "سلسلة الضعف الذكية",
+      "name_en": "Weakness Chain",
+      "category": "ألعاب عامة وتحديات عالمية",
+      "subjects": [
+        "كل المواد"
+      ],
+      "stages": [
+        "ابتدائي",
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "تظهر نقاط ضعف الطالب كحلقات سلسلة، وكل إجابة صحيحة بتكرار متباعد تقوّي حلقة حتى تكتمل السلسلة",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كل المواد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "مراجعة متباعدة",
+      "xp_reward": 30,
+      "gems_reward": 1,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 6,
+      "flutter_widget_hint": "Chain progress visual | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    },
+    {
+      "id": "game_100",
+      "name_ar": "بطولة المعلمين 13",
+      "name_en": "Teachers Championship",
+      "category": "ألعاب عامة وتحديات عالمية",
+      "subjects": [
+        "كل المواد"
+      ],
+      "stages": [
+        "متوسط",
+        "ثانوي",
+        "جامعة"
+      ],
+      "mechanic": "يواجه الطالب تحديات متدرجة من المعلمين الـ13 كلٌّ في تخصصه، ويفوز بشارات تخصصية دون أن يظهر الدلفين الملكي كلاعب",
+      "how_it_consumes_questions": "تسحب اللعبة أسئلة حية من بنك الأسئلة بفلترة stage/grade/term/subject/skill_tag مطابقة لصف الطالب المعزول ومواد كل المواد، وتعرض prompt وoptions فقط؛ hidden_solution وhidden_explanation لا يُرسلان للعميل إلا بعد إجابة خاطئة أو ضغط زر «لماذا؟» أو داخل المحادثة الذكية، وتُسجَّل المحاولة لتحديث نقاط الضعف والتكرار المتباعد.",
+      "question_format": "تحديات تخصصية",
+      "xp_reward": 10,
+      "gems_reward": 2,
+      "difficulty_levels": [
+        "سهل",
+        "متوسط",
+        "صعب",
+        "خبير"
+      ],
+      "session_minutes": 7,
+      "flutter_widget_hint": "Boss ladder map | RTL Arabic, bright white + royal blue + imperial gold, no dark theme",
+      "supabase_tables": [
+        "question_bank",
+        "game_sessions",
+        "student_progress",
+        "xp_ledger",
+        "gems_wallet",
+        "weakness_tracker"
+      ]
+    }
+  ]
+}

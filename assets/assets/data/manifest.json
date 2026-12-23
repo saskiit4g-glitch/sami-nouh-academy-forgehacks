@@ -1,0 +1,66 @@
+{
+  "project": "أكاديمية سامي نوح",
+  "made_by": "Sami Nouh",
+  "files": [
+    {
+      "name": "whiteboard_scenarios.json",
+      "bytes": 325398,
+      "sha256": "24df5e5c13c1b41c52ed36bfeef8e3a3b8e71ae0d1745d125c2ad329bf3a1e39"
+    },
+    {
+      "name": "games_100.json",
+      "bytes": 157002,
+      "sha256": "364e74785302494bbcf1232c250fb33437fc50ba7bb7e7e208a240c9a2e797d0"
+    },
+    {
+      "name": "questions_school.json",
+      "bytes": 165696,
+      "sha256": "802682e5304a748e213f236fa39afbf7681b90b4762b9b9692fdd8daaa19c8ae"
+    },
+    {
+      "name": "questions_tahsili_university.json",
+      "bytes": 96019,
+      "sha256": "de46e82bf4c78fed6a8020f81914b6db0f4e0bc540a2c56dc6c8518aade8b47f"
+    },
+    {
+      "name": "qudrat_quantitative.json",
+      "bytes": 457734,
+      "sha256": "4cf497ee058eeb189ed99f8fc88573442fadd7712d6ff5e45ad6375b6c396ab4"
+    },
+    {
+      "name": "qudrat_verbal.json",
+      "bytes": 560453,
+      "sha256": "c96d979b3611d2c9e797b5b93b38e2fd79073b5801bec7cd402c99ebd75e4e05"
+    },
+    {
+      "name": "qudrat_book_sami_nouh.pdf",
+      "bytes": 412277,
+      "sha256": "42ac75f1be1531117fb3e9403d76c255220d686d790cc88b4912245deac4da51"
+    },
+    {
+      "name": "pdf_links_final.json",
+      "bytes": 88165,
+      "sha256": "f1a062385ae364f8c87eac8ca0667f8afdc22250ab37f172dc26dacb8dd53124"
+    },
+    {
+      "name": "pdf_links_final.csv",
+      "bytes": 27922,
+      "sha256": "3405ccd59993aba9f673d837cc28c45d087448421e044e60489f21669c5705fb"
+    },
+    {
+      "name": "pdf_links_checked.json",
+      "bytes": 60006,
+      "sha256": "6f23303b5717fcb745e095246d36f6315701af66c4ee41d0a93e0d79fc8fae8a"
+    },
+    {
+      "name": "pdf_links_checked.csv",
+      "bytes": 35268,
+      "sha256": "c44fe68d78bd1fb0a8ad65b0be65c225f4ebf3fdd2e614b9b527916c17d86131"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 1617,
+      "sha256": "4ac5b24e6c25e10cbe84a0eb0e61c7b4b7c1f60dc4e68683923b2b04b298c613"
+    }
+  ]
+}

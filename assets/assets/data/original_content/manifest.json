@@ -1,0 +1,613 @@
+{
+ "schema_version": "1.0.0",
+ "academy": "أكاديمية سامي نوح",
+ "made_by": "Made by: Sami Nouh",
+ "index_file": "index.json",
+ "total_lessons": 93,
+ "total_questions": 1271,
+ "audit_2026_12_19": {
+  "rule": "الأسئلة من منهج المملكة فقط وكل سؤال يغطيه شرح درسه (التطبيق بلا AI)",
+  "audited_non_generated": 580,
+  "covered": 474,
+  "expanded_explanation": 94,
+  "extra_ideas_added": 86,
+  "replaced": 11,
+  "deleted": 1,
+  "concept_linked_questions": 1271,
+  "grade_placement_notes": 29
+ },
+ "grade_placement_2026_12_19": {
+  "rule": "نقل باعتماد المالك 2026-12-19 لصفوف نظام المسارات؛ المعرّفات والترتيب ثابتة وكل درس في مرحلة واحدة",
+  "reviewed_lessons": 29,
+  "moved_lessons": 26,
+  "confirmed_in_place_lessons": 3,
+  "details": [
+   {
+    "id": "sec-bio-g1-01",
+    "title": "البناء الضوئي",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "أحياء",
+     "unit": "أحياء 2 — الطاقة الخلوية"
+    }
+   },
+   {
+    "id": "sec-bio-g1-04",
+    "title": "الخلية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "أحياء",
+     "unit": "أحياء 2 — تركيب الخلية ووظائفها"
+    }
+   },
+   {
+    "id": "sec-bio-g3-09",
+    "title": "التطور والتنوع",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "تحصيلي",
+     "grade": "تحصيلي علمي",
+     "subject": "أحياء تحصيلي",
+     "unit": "تحصيلي علمي — إثراء: التنوع والتطور"
+    }
+   },
+   {
+    "id": "sec-bio-g3-10",
+    "title": "التقنية الحيوية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "أحياء",
+     "unit": "أحياء 2 — الوراثة الجزيئية"
+    }
+   },
+   {
+    "id": "sec-bio-g3-11",
+    "title": "الهرمونات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "أحياء",
+     "unit": "أحياء 2 — جهاز الغدد الصم"
+    }
+   },
+   {
+    "id": "sec-bio-g3-12",
+    "title": "الوراثة",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "أحياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "أحياء",
+     "unit": "أحياء 2 — التكاثر الجنسي والوراثة"
+    }
+   },
+   {
+    "id": "sec-chem-g1-01",
+    "title": "الجدول الدوري",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 2 — الجدول الدوري وتدرج الخواص"
+    }
+   },
+   {
+    "id": "sec-chem-g1-03",
+    "title": "الروابط الكيميائية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 2 — الروابط الكيميائية"
+    }
+   },
+   {
+    "id": "sec-chem-g2-06",
+    "title": "الأحماض",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 3 — الأحماض والقواعد"
+    }
+   },
+   {
+    "id": "sec-chem-g2-07",
+    "title": "الأحماض والقواعد",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 3 — الأحماض والقواعد"
+    }
+   },
+   {
+    "id": "sec-chem-g2-09",
+    "title": "المول",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 1 — المول"
+    }
+   },
+   {
+    "id": "sec-chem-g3-11",
+    "title": "الأيونات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 2 — المركبات الأيونية"
+    }
+   },
+   {
+    "id": "sec-chem-g3-12",
+    "title": "الطاقة في التفاعلات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "كيمياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "كيمياء",
+     "unit": "كيمياء 2 — الطاقة والتغيرات الكيميائية"
+    }
+   },
+   {
+    "id": "sec-math-g1-01",
+    "title": "الاحتمالات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 2 — الاحتمالات"
+    }
+   },
+   {
+    "id": "sec-math-g1-02",
+    "title": "المتتابعات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 2 — المتتابعات والمتسلسلات"
+    }
+   },
+   {
+    "id": "sec-math-g1-03",
+    "title": "المعادلات التربيعية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 2 — كثيرات الحدود والمعادلات"
+    }
+   },
+   {
+    "id": "sec-math-g2-04",
+    "title": "اللوغاريتمات",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 3 — العلاقات والدوال الأسية واللوغاريتمية"
+    }
+   },
+   {
+    "id": "sec-math-g2-06",
+    "title": "الميل",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 1 — التوازي والتعامد"
+    }
+   },
+   {
+    "id": "sec-math-g2-07",
+    "title": "الهندسة التحليلية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 1 — البرهان الإحداثي والتوازي والتعامد"
+    }
+   },
+   {
+    "id": "sec-math-g3-10",
+    "title": "التباديل والتوافيق",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "رياضيات"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "رياضيات",
+     "unit": "رياضيات 2 — الاحتمال باستعمال التباديل والتوافيق"
+    }
+   },
+   {
+    "id": "sec-phys-g1-02",
+    "title": "الزخم",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "فيزياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "فيزياء",
+     "unit": "فيزياء 2 — الزخم وحفظه"
+    }
+   },
+   {
+    "id": "sec-phys-g2-05",
+    "title": "الضغط",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "فيزياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "فيزياء",
+     "unit": "فيزياء 3 — حالات المادة وخصائص الموائع"
+    }
+   },
+   {
+    "id": "sec-phys-g2-08",
+    "title": "الكهرباء",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "فيزياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "فيزياء",
+     "unit": "فيزياء 3 — الكهرباء التيارية والدوائر"
+    }
+   },
+   {
+    "id": "sec-phys-g3-10",
+    "title": "الجاذبية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "فيزياء"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "فيزياء",
+     "unit": "فيزياء 2 — الجاذبية"
+    }
+   },
+   {
+    "id": "sec-social-g2-03",
+    "title": "تاريخ السعودية — الدولة الثانية وأئمتها",
+    "action": "confirmed_in_place",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "اجتماعيات/تاريخ"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "اجتماعيات/تاريخ",
+     "unit": "التاريخ — تاريخ المملكة العربية السعودية"
+    }
+   },
+   {
+    "id": "sec-social-g2-04",
+    "title": "الاقتصاد الوطني",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثاني الثانوي",
+     "subject": "اجتماعيات/تاريخ"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "اجتماعيات/تاريخ",
+     "unit": "الدراسات الاجتماعية — المملكة والعالم والاقتصاد"
+    }
+   },
+   {
+    "id": "sec-social-g3-05",
+    "title": "الجغرافيا السياسية",
+    "action": "confirmed_in_place",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "اجتماعيات/تاريخ"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "اجتماعيات/تاريخ",
+     "unit": "الجغرافيا — مكانة المملكة"
+    }
+   },
+   {
+    "id": "sec-social-g3-06",
+    "title": "البيئة والتنمية",
+    "action": "moved",
+    "from": {
+     "stage": "ثانوي",
+     "grade": "الثالث الثانوي",
+     "subject": "اجتماعيات/تاريخ"
+    },
+    "to": {
+     "stage": "ثانوي",
+     "grade": "الأول الثانوي",
+     "subject": "اجتماعيات/تاريخ",
+     "unit": "الدراسات الاجتماعية — البيئة والتنمية"
+    }
+   },
+   {
+    "id": "tahsili-chem-03",
+    "title": "مراجعة كيمياء التحصيلي: ذرة وروابط ومول وأحماض وتفاعلات",
+    "action": "confirmed_in_place",
+    "from": {
+     "stage": "تحصيلي",
+     "grade": "تحصيلي علمي",
+     "subject": "كيمياء تحصيلي"
+    },
+    "to": {
+     "stage": "تحصيلي",
+     "grade": "تحصيلي علمي",
+     "subject": "كيمياء تحصيلي",
+     "unit": "تحصيلي علمي"
+    }
+   }
+  ]
+ },
+ "expansion_2026_12_19": {
+  "rule": "تغطية كاملة بلا اختصار ولا رؤوس أقلام: أهداف ومفردات وشرح كامل لكل فكرة مع تحقق وأمثلة لكل نوع وأخطاء وتدريبات متدرجة وبطاقات ملخص بصرية ومسار مرحلي بنقاط وملخص وحدة واختبار فصل",
+  "lessons_expanded": 93,
+  "objectives": 562,
+  "vocabulary": 644,
+  "deep_sections": 644,
+  "deep_chars": 368289,
+  "check_questions": 644,
+  "extra_examples": 424,
+  "extra_mistakes": 186,
+  "graded_exercises": 558,
+  "summary_cards": 483,
+  "unit_reviews": 29,
+  "chapter_test_questions": 232,
+  "learning_path_steps": 1753
+ },
+ "files": [
+  {
+   "file": "lessons_secondary_physics.json",
+   "lessons": 12,
+   "subjects": [
+    "فيزياء"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_chemistry.json",
+   "lessons": 12,
+   "subjects": [
+    "كيمياء"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_math.json",
+   "lessons": 13,
+   "subjects": [
+    "رياضيات"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_biology.json",
+   "lessons": 11,
+   "subjects": [
+    "أحياء"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_kafa.json",
+   "lessons": 8,
+   "subjects": [
+    "كفايات لغوية"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_english.json",
+   "lessons": 7,
+   "subjects": [
+    "لغة إنجليزية"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_tech.json",
+   "lessons": 6,
+   "subjects": [
+    "تقنية رقمية"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_secondary_social.json",
+   "lessons": 6,
+   "subjects": [
+    "اجتماعيات/تاريخ"
+   ],
+   "stages": [
+    "ثانوي"
+   ]
+  },
+  {
+   "file": "lessons_qudrat.json",
+   "lessons": 13,
+   "subjects": [
+    "قدرات كمي",
+    "قدرات لفظي"
+   ],
+   "stages": [
+    "قدرات"
+   ]
+  },
+  {
+   "file": "lessons_tahsili.json",
+   "lessons": 5,
+   "subjects": [
+    "أحياء تحصيلي",
+    "رياضيات تحصيلي",
+    "فيزياء تحصيلي",
+    "كيمياء تحصيلي"
+   ],
+   "stages": [
+    "تحصيلي"
+   ]
+  }
+ ]
+}

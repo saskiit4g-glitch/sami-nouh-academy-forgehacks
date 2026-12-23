@@ -1,0 +1,4427 @@
+{
+ "schema_version": "1.0.0",
+ "academy": "أكاديمية سامي نوح",
+ "made_by": "Made by: Sami Nouh",
+ "catalog": {
+  "total_resources": 1201,
+  "note": "الكتالوج الحالي قائمة موارد (لا يحتوي حقول وحدات/دروس)؛ لذلك الفهرس هيكلي: مرحلة/صف/مادة/عدد موارد، دون روابط أو قنوات. عناوين الدروس المستهدفة مأخوذة من بنوك أسئلة المشروع الداخلية.",
+  "stages": [
+   {
+    "stage": "روضة",
+    "resource_count": 17,
+    "grades": [
+     {
+      "grade": "تمهيدي",
+      "raw_variants": [
+       "تمهيدي"
+      ],
+      "resource_count": 17,
+      "subjects": [
+       {
+        "subject": "وحدة البيئة",
+        "resource_count": 2
+       },
+       {
+        "subject": "وحدة العائلة",
+        "resource_count": 2
+       },
+       {
+        "subject": "وحدة الملبس",
+        "resource_count": 2
+       },
+       {
+        "subject": "وحدة المواصلات",
+        "resource_count": 2
+       },
+       {
+        "subject": "وحدة صحتي وسلامتي",
+        "resource_count": 2
+       },
+       {
+        "subject": "وحدة الأصحاب",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة الأيدي",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة الرمل",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة الغذاء",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة الماء",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة المسكن",
+        "resource_count": 1
+       },
+       {
+        "subject": "وحدة كتابي",
+        "resource_count": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "stage": "ابتدائي",
+    "resource_count": 171,
+    "grades": [
+     {
+      "grade": "أول ابتدائي",
+      "raw_variants": [
+       "أول",
+       "أول ابتدائي"
+      ],
+      "resource_count": 27,
+      "subjects": [
+       {
+        "subject": "رياضيات",
+        "resource_count": 6
+       },
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 5
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 4
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية بدنية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثالث ابتدائي",
+      "raw_variants": [
+       "ثالث",
+       "ثالث ابتدائي"
+      ],
+      "resource_count": 25,
+      "subjects": [
+       {
+        "subject": "لغتي",
+        "resource_count": 6
+       },
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 4
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية بدنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "توحيد",
+        "resource_count": 1
+       },
+       {
+        "subject": "فقه",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثاني ابتدائي",
+      "raw_variants": [
+       "ثاني",
+       "ثاني ابتدائي"
+      ],
+      "resource_count": 21,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 4
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 3
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية بدنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 1
+       },
+       {
+        "subject": "قرآن",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغتي الجميلة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "خامس ابتدائي",
+      "raw_variants": [
+       "خامس",
+       "خامس ابتدائي"
+      ],
+      "resource_count": 33,
+      "subjects": [
+       {
+        "subject": "رياضيات",
+        "resource_count": 6
+       },
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغتي الجميلة",
+        "resource_count": 4
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 3
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 2
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية فنية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "رابع ابتدائي",
+      "raw_variants": [
+       "رابع",
+       "رابع ابتدائي"
+      ],
+      "resource_count": 34,
+      "subjects": [
+       {
+        "subject": "رياضيات",
+        "resource_count": 5
+       },
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 4
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 4
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 3
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية بدنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية فنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغتي الجميلة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "سادس ابتدائي",
+      "raw_variants": [
+       "سادس",
+       "سادس ابتدائي"
+      ],
+      "resource_count": 31,
+      "subjects": [
+       {
+        "subject": "رياضيات",
+        "resource_count": 7
+       },
+       {
+        "subject": "عام",
+        "resource_count": 5
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغتي الجميلة",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 2
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 2
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تربية فنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "stage": "متوسط",
+    "resource_count": 107,
+    "grades": [
+     {
+      "grade": "أول متوسط",
+      "raw_variants": [
+       "أول",
+       "أول متوسط"
+      ],
+      "resource_count": 40,
+      "subjects": [
+       {
+        "subject": "رياضيات",
+        "resource_count": 9
+       },
+       {
+        "subject": "عام",
+        "resource_count": 7
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 5
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغتي الخالدة",
+        "resource_count": 4
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثالث متوسط",
+      "raw_variants": [
+       "ثالث",
+       "ثالث متوسط"
+      ],
+      "resource_count": 35,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 8
+       },
+       {
+        "subject": "لغتي الخالدة",
+        "resource_count": 6
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 5
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 5
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثاني متوسط",
+      "raw_variants": [
+       "ثاني",
+       "ثاني متوسط"
+      ],
+      "resource_count": 32,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 7
+       },
+       {
+        "subject": "علوم",
+        "resource_count": 6
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 5
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "دراسات إسلامية",
+        "resource_count": 2
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغتي الخالدة",
+        "resource_count": 2
+       },
+       {
+        "subject": "مهارات رقمية",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي",
+        "resource_count": 1
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغتي",
+        "resource_count": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "stage": "ثانوي",
+    "resource_count": 182,
+    "grades": [
+     {
+      "grade": "أول ثانوي",
+      "raw_variants": [
+       "أول",
+       "أول ثانوي"
+      ],
+      "resource_count": 62,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 9
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 6
+       },
+       {
+        "subject": "تقنية رقمية",
+        "resource_count": 5
+       },
+       {
+        "subject": "أحياء",
+        "resource_count": 4
+       },
+       {
+        "subject": "دراسات اجتماعية",
+        "resource_count": 4
+       },
+       {
+        "subject": "كفايات لغوية",
+        "resource_count": 4
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 4
+       },
+       {
+        "subject": "إنجليزي Mega Goal",
+        "resource_count": 3
+       },
+       {
+        "subject": "لغة إنجليزية Mega Goal 1",
+        "resource_count": 3
+       },
+       {
+        "subject": "أحياء 1",
+        "resource_count": 2
+       },
+       {
+        "subject": "تفكير ناقد",
+        "resource_count": 2
+       },
+       {
+        "subject": "فيزياء",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء 1",
+        "resource_count": 2
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية رقمية 1",
+        "resource_count": 1
+       },
+       {
+        "subject": "رياضيات 1-1",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم البيئة",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم بيئة",
+        "resource_count": 1
+       },
+       {
+        "subject": "فيزياء 1",
+        "resource_count": 1
+       },
+       {
+        "subject": "كفايات لغوية 1",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة عربية",
+        "resource_count": 1
+       },
+       {
+        "subject": "نشاط إنجليزي Mega Goal 1",
+        "resource_count": 1
+       },
+       {
+        "subject": "نشاط رياضيات 1-1",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثالث ثانوي",
+      "raw_variants": [
+       "ثالث",
+       "ثالث ثانوي"
+      ],
+      "resource_count": 48,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 6
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 4
+       },
+       {
+        "subject": "قانون",
+        "resource_count": 4
+       },
+       {
+        "subject": "تقنية رقمية",
+        "resource_count": 3
+       },
+       {
+        "subject": "فيزياء",
+        "resource_count": 3
+       },
+       {
+        "subject": "أنظمة جسم الإنسان",
+        "resource_count": 2
+       },
+       {
+        "subject": "إدارة أعمال",
+        "resource_count": 2
+       },
+       {
+        "subject": "إنجليزي Mega Goal",
+        "resource_count": 2
+       },
+       {
+        "subject": "ذكاء اصطناعي",
+        "resource_count": 2
+       },
+       {
+        "subject": "علوم أرض وفضاء",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء",
+        "resource_count": 2
+       },
+       {
+        "subject": "أصول فقه",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة فعاليات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تسويق",
+        "resource_count": 1
+       },
+       {
+        "subject": "تصميم رقمي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تصميم هندسي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية رقمية 3",
+        "resource_count": 1
+       },
+       {
+        "subject": "جغرافيا",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم بيئة",
+        "resource_count": 1
+       },
+       {
+        "subject": "فرائض",
+        "resource_count": 1
+       },
+       {
+        "subject": "فقه",
+        "resource_count": 1
+       },
+       {
+        "subject": "كفايات لغوية",
+        "resource_count": 1
+       },
+       {
+        "subject": "كيمياء 3",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مبادئ إدارة",
+        "resource_count": 1
+       },
+       {
+        "subject": "مصطلح حديث",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة برمجيات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ثاني ثانوي",
+      "raw_variants": [
+       "ثاني",
+       "ثاني ثانوي"
+      ],
+      "resource_count": 71,
+      "subjects": [
+       {
+        "subject": "عام",
+        "resource_count": 8
+       },
+       {
+        "subject": "كيمياء",
+        "resource_count": 6
+       },
+       {
+        "subject": "أحياء",
+        "resource_count": 5
+       },
+       {
+        "subject": "رياضيات",
+        "resource_count": 5
+       },
+       {
+        "subject": "إدارة أعمال",
+        "resource_count": 4
+       },
+       {
+        "subject": "تاريخ",
+        "resource_count": 4
+       },
+       {
+        "subject": "كفايات لغوية",
+        "resource_count": 3
+       },
+       {
+        "subject": "لغة إنجليزية",
+        "resource_count": 3
+       },
+       {
+        "subject": "مبادئ علوم صحية",
+        "resource_count": 3
+       },
+       {
+        "subject": "إنجليزي Mega Goal",
+        "resource_count": 2
+       },
+       {
+        "subject": "تقنية رقمية",
+        "resource_count": 2
+       },
+       {
+        "subject": "علم البيانات",
+        "resource_count": 2
+       },
+       {
+        "subject": "فيزياء",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة",
+        "resource_count": 2
+       },
+       {
+        "subject": "أحياء 2-2",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة مالية",
+        "resource_count": 1
+       },
+       {
+        "subject": "اجتماعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تفسير",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية رقمية 2",
+        "resource_count": 1
+       },
+       {
+        "subject": "توحيد",
+        "resource_count": 1
+       },
+       {
+        "subject": "حديث",
+        "resource_count": 1
+       },
+       {
+        "subject": "رياضيات 2-2",
+        "resource_count": 1
+       },
+       {
+        "subject": "فنون",
+        "resource_count": 1
+       },
+       {
+        "subject": "فيزياء 2",
+        "resource_count": 1
+       },
+       {
+        "subject": "قراءات",
+        "resource_count": 1
+       },
+       {
+        "subject": "كفايات لغوية 2-1",
+        "resource_count": 1
+       },
+       {
+        "subject": "كفايات لغوية 2-2",
+        "resource_count": 1
+       },
+       {
+        "subject": "كيمياء 2-2",
+        "resource_count": 1
+       },
+       {
+        "subject": "لغة إنجليزية Mega Goal 2",
+        "resource_count": 1
+       },
+       {
+        "subject": "لياقة وثقافة صحية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مقدمة في الأعمال",
+        "resource_count": 1
+       },
+       {
+        "subject": "مهارات حياتية وأسرية",
+        "resource_count": 1
+       },
+       {
+        "subject": "نشاط إنجليزي Mega Goal 2",
+        "resource_count": 1
+       },
+       {
+        "subject": "نشاط رياضيات 2-2",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "عام",
+      "raw_variants": [
+       "عام"
+      ],
+      "resource_count": 1,
+      "subjects": [
+       {
+        "subject": "فيزياء",
+        "resource_count": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "stage": "جامعة",
+    "resource_count": 724,
+    "grades": [
+     {
+      "grade": "DevOps",
+      "raw_variants": [
+       "DevOps"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "CI/CD",
+        "resource_count": 1
+       },
+       {
+        "subject": "Docker",
+        "resource_count": 1
+       },
+       {
+        "subject": "Kubernetes",
+        "resource_count": 1
+       },
+       {
+        "subject": "أساسيات DevOps",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "آثار",
+      "raw_variants": [
+       "آثار"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تقنيات علم الآثار",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم الآثار",
+        "resource_count": 1
+       },
+       {
+        "subject": "مدخل علم الآثار",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أتمتة صناعية",
+      "raw_variants": [
+       "أتمتة صناعية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "Siemens PLC S7",
+        "resource_count": 1
+       },
+       {
+        "subject": "أتمتة صناعية",
+        "resource_count": 1
+       },
+       {
+        "subject": "برمجة PLC",
+        "resource_count": 1
+       },
+       {
+        "subject": "دليل الأتمتة الصناعية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أصول تربية",
+      "raw_variants": [
+       "أصول تربية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أصول التربية",
+        "resource_count": 1
+       },
+       {
+        "subject": "أصول التربية الإسلامية",
+        "resource_count": 1
+       },
+       {
+        "subject": "أصول التربية والتعليم",
+        "resource_count": 1
+       },
+       {
+        "subject": "الأصول الاجتماعية والفلسفية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ألعاب",
+      "raw_variants": [
+       "ألعاب"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "Unity",
+        "resource_count": 1
+       },
+       {
+        "subject": "تطوير ألعاب Unity",
+        "resource_count": 1
+       },
+       {
+        "subject": "تطوير ألعاب Unity 2D",
+        "resource_count": 1
+       },
+       {
+        "subject": "صناعة ألعاب الفيديو",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أمن سيبراني متقدم",
+      "raw_variants": [
+       "أمن سيبراني متقدم"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "اختبار الاختراق",
+        "resource_count": 1
+       },
+       {
+        "subject": "اكتشاف الثغرات",
+        "resource_count": 1
+       },
+       {
+        "subject": "حقن SQL",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أنثروبولوجيا",
+      "raw_variants": [
+       "أنثروبولوجيا"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أنثروبولوجيا ثقافية",
+        "resource_count": 2
+       },
+       {
+        "subject": "مدخل الأنثروبولوجيا",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أنيميشن",
+      "raw_variants": [
+       "أنيميشن"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أنيميشن 2D",
+        "resource_count": 2
+       },
+       {
+        "subject": "قواعد الرسوم المتحركة",
+        "resource_count": 1
+       },
+       {
+        "subject": "موشن وأنيميشن",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "أنيميشن وموشن",
+      "raw_variants": [
+       "أنيميشن وموشن"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "موشن جرافيك",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "إدارة أعمال",
+      "raw_variants": [
+       "إدارة أعمال"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تأمين",
+        "resource_count": 3
+       }
+      ]
+     },
+     {
+      "grade": "إدارة تربوية",
+      "raw_variants": [
+       "إدارة تربوية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "الإدارة التربوية",
+        "resource_count": 2
+       },
+       {
+        "subject": "الإدارة المدرسية",
+        "resource_count": 1
+       },
+       {
+        "subject": "التخطيط التربوي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "إدارة جودة عالمية",
+      "raw_variants": [
+       "إدارة جودة عالمية"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "ISO 9001",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة جودة شاملة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "إدارة وقانون",
+      "raw_variants": [
+       "إدارة وقانون"
+      ],
+      "resource_count": 49,
+      "subjects": [
+       {
+        "subject": "إدارة أعمال",
+        "resource_count": 3
+       },
+       {
+        "subject": "إدارة مشاريع",
+        "resource_count": 3
+       },
+       {
+        "subject": "اقتصاد جزئي",
+        "resource_count": 3
+       },
+       {
+        "subject": "اقتصاد كلي",
+        "resource_count": 3
+       },
+       {
+        "subject": "تسويق",
+        "resource_count": 3
+       },
+       {
+        "subject": "ريادة أعمال",
+        "resource_count": 3
+       },
+       {
+        "subject": "سلاسل إمداد ولوجستيات",
+        "resource_count": 3
+       },
+       {
+        "subject": "قانون تجاري",
+        "resource_count": 3
+       },
+       {
+        "subject": "قانون جنائي",
+        "resource_count": 3
+       },
+       {
+        "subject": "قانون مدني",
+        "resource_count": 3
+       },
+       {
+        "subject": "مالية واستثمار",
+        "resource_count": 3
+       },
+       {
+        "subject": "محاسبة مالية",
+        "resource_count": 3
+       },
+       {
+        "subject": "محاسبة متوسطة",
+        "resource_count": 3
+       },
+       {
+        "subject": "موارد بشرية",
+        "resource_count": 3
+       },
+       {
+        "subject": "نظم معلومات إدارية",
+        "resource_count": 3
+       },
+       {
+        "subject": "أحوال شخصية",
+        "resource_count": 2
+       },
+       {
+        "subject": "قانون إداري",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "إرشاد نفسي",
+      "raw_variants": [
+       "إرشاد نفسي"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أساسيات الإرشاد النفسي",
+        "resource_count": 1
+       },
+       {
+        "subject": "الإرشاد الأسري",
+        "resource_count": 1
+       },
+       {
+        "subject": "التوجيه والإرشاد",
+        "resource_count": 1
+       },
+       {
+        "subject": "نظريات الإرشاد والعلاج",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "إعلام جديد",
+      "raw_variants": [
+       "إعلام جديد"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "الإعلام الجديد",
+        "resource_count": 1
+       },
+       {
+        "subject": "علوم الإعلام والاتصال",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "إنترنت أشياء",
+      "raw_variants": [
+       "إنترنت أشياء"
+      ],
+      "resource_count": 1,
+      "subjects": [
+       {
+        "subject": "إنترنت الأشياء الصناعي IIoT",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "اقتصاد سلوكي",
+      "raw_variants": [
+       "اقتصاد سلوكي"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "اقتصاد سلوكي",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "بلوكتشين",
+      "raw_variants": [
+       "بلوكتشين"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "Ethereum وSolidity",
+        "resource_count": 1
+       },
+       {
+        "subject": "أساسيات البلوكتشين",
+        "resource_count": 1
+       },
+       {
+        "subject": "تطبيقات لامركزية Dapp",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تجارة إلكترونية",
+      "raw_variants": [
+       "تجارة إلكترونية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "تجارة إلكترونية",
+        "resource_count": 2
+       },
+       {
+        "subject": "تجارة إلكترونية للمبتدئين",
+        "resource_count": 1
+       },
+       {
+        "subject": "تجارة إلكترونية من الصفر",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تخصصات نوعية وحديثة",
+      "raw_variants": [
+       "تخصصات نوعية وحديثة"
+      ],
+      "resource_count": 39,
+      "subjects": [
+       {
+        "subject": "أرصاد جوية",
+        "resource_count": 3
+       },
+       {
+        "subject": "إدارة فعاليات",
+        "resource_count": 3
+       },
+       {
+        "subject": "إعلام رقمي وصحافة",
+        "resource_count": 3
+       },
+       {
+        "subject": "إنتاج سينمائي وتلفزيوني",
+        "resource_count": 3
+       },
+       {
+        "subject": "تصميم أزياء",
+        "resource_count": 3
+       },
+       {
+        "subject": "تصميم جرافيكي",
+        "resource_count": 3
+       },
+       {
+        "subject": "سياحة وضيافة وفنادق",
+        "resource_count": 3
+       },
+       {
+        "subject": "طيران تجاري",
+        "resource_count": 3
+       },
+       {
+        "subject": "علاقات عامة",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم بحار",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم رياضة ونشاط بدني",
+        "resource_count": 3
+       },
+       {
+        "subject": "فنون بصرية",
+        "resource_count": 3
+       },
+       {
+        "subject": "موسيقى",
+        "resource_count": 3
+       }
+      ]
+     },
+     {
+      "grade": "تربية بدنية ورياضة",
+      "raw_variants": [
+       "تربية بدنية ورياضة"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "بايوميكانيك",
+        "resource_count": 1
+       },
+       {
+        "subject": "بحث علمي رياضي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تشريح رياضي",
+        "resource_count": 1
+       },
+       {
+        "subject": "علوم الرياضة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ترجمة فورية",
+      "raw_variants": [
+       "ترجمة فورية"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "ترجمة تتابعية وتعاقبية",
+        "resource_count": 1
+       },
+       {
+        "subject": "ترجمة فورية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تسويق رقمي",
+      "raw_variants": [
+       "تسويق رقمي"
+      ],
+      "resource_count": 6,
+      "subjects": [
+       {
+        "subject": "تسويق إلكتروني",
+        "resource_count": 3
+       },
+       {
+        "subject": "أساسيات التسويق الرقمي",
+        "resource_count": 2
+       },
+       {
+        "subject": "أساسيات التسويق",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تصميم UX/UI",
+      "raw_variants": [
+       "تصميم UX/UI"
+      ],
+      "resource_count": 5,
+      "subjects": [
+       {
+        "subject": "UI/UX",
+        "resource_count": 2
+       },
+       {
+        "subject": "تصميم واجهات وتجربة مستخدم",
+        "resource_count": 2
+       },
+       {
+        "subject": "UI Design وFigma",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تطوير ألعاب",
+      "raw_variants": [
+       "تطوير ألعاب"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "Unity 2D",
+        "resource_count": 1
+       },
+       {
+        "subject": "Unity للمبتدئين",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تعلم عميق",
+      "raw_variants": [
+       "تعلم عميق"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أساسيات التعلم العميق",
+        "resource_count": 1
+       },
+       {
+        "subject": "التعلم العميق التطبيقي",
+        "resource_count": 1
+       },
+       {
+        "subject": "الشبكات العصبية الاصطناعية",
+        "resource_count": 1
+       },
+       {
+        "subject": "الشبكات العصبية والتعلم العميق",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تقنيات تعليم",
+      "raw_variants": [
+       "تقنيات تعليم"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تقنيات التعليم",
+        "resource_count": 1
+       },
+       {
+        "subject": "تكنولوجيا التعليم",
+        "resource_count": 1
+       },
+       {
+        "subject": "مستحدثات تكنولوجيا التعليم",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تقنية حيوية",
+      "raw_variants": [
+       "تقنية حيوية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تقنية حيوية",
+        "resource_count": 1
+       },
+       {
+        "subject": "تكنولوجيا حيوية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مقدمة تقنية حيوية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "تمريض",
+      "raw_variants": [
+       "تمريض"
+      ],
+      "resource_count": 15,
+      "subjects": [
+       {
+        "subject": "تمريض باطني جراحي",
+        "resource_count": 4
+       },
+       {
+        "subject": "أساسيات تمريض",
+        "resource_count": 3
+       },
+       {
+        "subject": "تقييم صحي",
+        "resource_count": 2
+       },
+       {
+        "subject": "تمريض أطفال",
+        "resource_count": 2
+       },
+       {
+        "subject": "تمريض أمومة",
+        "resource_count": 2
+       },
+       {
+        "subject": "تمريض طوارئ وعناية مركزة",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "جيولوجيا بترول وتعدين",
+      "raw_variants": [
+       "جيولوجيا بترول وتعدين"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "جيولوجيا النفط",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "حاسب وتقنية",
+      "raw_variants": [
+       "حاسب وتقنية"
+      ],
+      "resource_count": 46,
+      "subjects": [
+       {
+        "subject": "أمن سيبراني",
+        "resource_count": 3
+       },
+       {
+        "subject": "برمجة C++",
+        "resource_count": 3
+       },
+       {
+        "subject": "برمجة Java",
+        "resource_count": 3
+       },
+       {
+        "subject": "برمجة Python",
+        "resource_count": 3
+       },
+       {
+        "subject": "تطوير تطبيقات",
+        "resource_count": 3
+       },
+       {
+        "subject": "تطوير ويب",
+        "resource_count": 3
+       },
+       {
+        "subject": "ذكاء اصطناعي وتعلم آلة",
+        "resource_count": 3
+       },
+       {
+        "subject": "شبكات",
+        "resource_count": 3
+       },
+       {
+        "subject": "علم بيانات",
+        "resource_count": 3
+       },
+       {
+        "subject": "قواعد بيانات",
+        "resource_count": 3
+       },
+       {
+        "subject": "نظم تشغيل",
+        "resource_count": 3
+       },
+       {
+        "subject": "هياكل بيانات وخوارزميات",
+        "resource_count": 3
+       },
+       {
+        "subject": "حوسبة سحابية",
+        "resource_count": 2
+       },
+       {
+        "subject": "رياضيات متقطعة",
+        "resource_count": 2
+       },
+       {
+        "subject": "معمارية حاسب",
+        "resource_count": 2
+       },
+       {
+        "subject": "نظم معلومات",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة برمجيات",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "حرف ومهن تقنية",
+      "raw_variants": [
+       "حرف ومهن تقنية"
+      ],
+      "resource_count": 12,
+      "subjects": [
+       {
+        "subject": "تكييف",
+        "resource_count": 2
+       },
+       {
+        "subject": "سباكة",
+        "resource_count": 2
+       },
+       {
+        "subject": "كهرباء",
+        "resource_count": 2
+       },
+       {
+        "subject": "لحام",
+        "resource_count": 2
+       },
+       {
+        "subject": "ميكانيكا سيارات",
+        "resource_count": 2
+       },
+       {
+        "subject": "نجارة",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "حوسبة كمومية",
+      "raw_variants": [
+       "حوسبة كمومية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أساسيات الحوسبة الكمية",
+        "resource_count": 1
+       },
+       {
+        "subject": "الحوسبة الكمومية للمبتدئين",
+        "resource_count": 1
+       },
+       {
+        "subject": "الحوسبة الكمومية مع Qiskit",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "درونات",
+      "raw_variants": [
+       "درونات"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "برمجة الطائرات بدون طيار",
+        "resource_count": 1
+       },
+       {
+        "subject": "درونز UAV",
+        "resource_count": 1
+       },
+       {
+        "subject": "كورس الطائرات المسيرة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "رؤية حاسوب",
+      "raw_variants": [
+       "رؤية حاسوب"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أساسيات رؤية الحاسوب",
+        "resource_count": 1
+       },
+       {
+        "subject": "اكتشاف الأجسام YOLO",
+        "resource_count": 1
+       },
+       {
+        "subject": "الرؤية الحاسوبية",
+        "resource_count": 1
+       },
+       {
+        "subject": "رؤية الحاسب بالعربي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "روبوتات",
+      "raw_variants": [
+       "روبوتات"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "ROS1",
+        "resource_count": 1
+       },
+       {
+        "subject": "ROS2",
+        "resource_count": 1
+       },
+       {
+        "subject": "ROS2 التطبيقي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ريادة أعمال وشركات ناشئة",
+      "raw_variants": [
+       "ريادة أعمال وشركات ناشئة"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "ريادة أعمال",
+        "resource_count": 3
+       },
+       {
+        "subject": "شركات ناشئة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "رياضيات",
+      "raw_variants": [
+       "رياضيات"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "رياضيات متقدمة",
+        "resource_count": 3
+       }
+      ]
+     },
+     {
+      "grade": "رياضيات مالية",
+      "raw_variants": [
+       "رياضيات مالية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "رياضة مالية",
+        "resource_count": 1
+       },
+       {
+        "subject": "رياضيات تمويل واستثمار",
+        "resource_count": 1
+       },
+       {
+        "subject": "رياضيات مالية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "سيارات كهربائية",
+      "raw_variants": [
+       "سيارات كهربائية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "بطاريات وشحن السيارات الكهربائية",
+        "resource_count": 1
+       },
+       {
+        "subject": "تكنولوجيا المركبات الكهربائية والهجينة",
+        "resource_count": 1
+       },
+       {
+        "subject": "دورة سيارات كهربائية للمبتدئين",
+        "resource_count": 1
+       },
+       {
+        "subject": "صيانة سيارات الهايبرد",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "سيرة",
+      "raw_variants": [
+       "سيرة"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "السيرة النبوية",
+        "resource_count": 3
+       },
+       {
+        "subject": "فقه السيرة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "صناعة محتوى",
+      "raw_variants": [
+       "صناعة محتوى"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "صناعة محتوى",
+        "resource_count": 1
+       },
+       {
+        "subject": "كتابة محتوى إبداعي",
+        "resource_count": 1
+       },
+       {
+        "subject": "محتوى يوتيوب",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "صيدلة",
+      "raw_variants": [
+       "صيدلة"
+      ],
+      "resource_count": 15,
+      "subjects": [
+       {
+        "subject": "صيدلانيات",
+        "resource_count": 2
+       },
+       {
+        "subject": "صيدلة سريرية",
+        "resource_count": 2
+       },
+       {
+        "subject": "عقاقير",
+        "resource_count": 2
+       },
+       {
+        "subject": "علم أدوية",
+        "resource_count": 2
+       },
+       {
+        "subject": "علم سموم",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء صيدلية",
+        "resource_count": 2
+       },
+       {
+        "subject": "أدوية قلب وأوعية",
+        "resource_count": 1
+       },
+       {
+        "subject": "صيدلة إكلينيكية",
+        "resource_count": 1
+       },
+       {
+        "subject": "صيدلة إكلينيكية عناية مركزة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ضيافة وسياحة",
+      "raw_variants": [
+       "ضيافة وسياحة"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "إدارة الضيافة",
+        "resource_count": 2
+       },
+       {
+        "subject": "خدمة المطاعم والضيافة",
+        "resource_count": 1
+       },
+       {
+        "subject": "سياحة وفنادق",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طاقة متجددة",
+      "raw_variants": [
+       "طاقة متجددة"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أنظمة كهروضوئية PV",
+        "resource_count": 1
+       },
+       {
+        "subject": "تصميم منظومات شمسية",
+        "resource_count": 1
+       },
+       {
+        "subject": "طاقة متجددة",
+        "resource_count": 1
+       },
+       {
+        "subject": "محاضرات الطاقة المتجددة والبديلة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طب أسنان",
+      "raw_variants": [
+       "طب أسنان"
+      ],
+      "resource_count": 19,
+      "subjects": [
+       {
+        "subject": "تركيبات",
+        "resource_count": 3
+       },
+       {
+        "subject": "علاج جذور",
+        "resource_count": 3
+       },
+       {
+        "subject": "أشعة أسنان",
+        "resource_count": 2
+       },
+       {
+        "subject": "تشريح أسنان",
+        "resource_count": 2
+       },
+       {
+        "subject": "تقويم أسنان",
+        "resource_count": 2
+       },
+       {
+        "subject": "جراحة وجه وفكين",
+        "resource_count": 2
+       },
+       {
+        "subject": "طب أسنان أطفال",
+        "resource_count": 2
+       },
+       {
+        "subject": "مواد سنية",
+        "resource_count": 2
+       },
+       {
+        "subject": "علاج تحفظي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طب بشري",
+      "raw_variants": [
+       "طب بشري"
+      ],
+      "resource_count": 58,
+      "subjects": [
+       {
+        "subject": "نساء وولادة",
+        "resource_count": 4
+       },
+       {
+        "subject": "تشريح Anatomy",
+        "resource_count": 3
+       },
+       {
+        "subject": "جلدية",
+        "resource_count": 3
+       },
+       {
+        "subject": "أحياء دقيقة Microbiology",
+        "resource_count": 2
+       },
+       {
+        "subject": "أشعة Radiology",
+        "resource_count": 2
+       },
+       {
+        "subject": "أطفال",
+        "resource_count": 2
+       },
+       {
+        "subject": "أنسجة Histology",
+        "resource_count": 2
+       },
+       {
+        "subject": "تخدير",
+        "resource_count": 2
+       },
+       {
+        "subject": "جراحة عامة",
+        "resource_count": 2
+       },
+       {
+        "subject": "سنة تحضيرية صحية",
+        "resource_count": 2
+       },
+       {
+        "subject": "طب أسرة",
+        "resource_count": 2
+       },
+       {
+        "subject": "طب أطفال",
+        "resource_count": 2
+       },
+       {
+        "subject": "طب باطني",
+        "resource_count": 2
+       },
+       {
+        "subject": "طب طوارئ",
+        "resource_count": 2
+       },
+       {
+        "subject": "طوارئ",
+        "resource_count": 2
+       },
+       {
+        "subject": "عظام",
+        "resource_count": 2
+       },
+       {
+        "subject": "علم أدوية Pharmacology",
+        "resource_count": 2
+       },
+       {
+        "subject": "علم أمراض Pathology",
+        "resource_count": 2
+       },
+       {
+        "subject": "فسيولوجي Physiology",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء حيوية Biochemistry",
+        "resource_count": 2
+       },
+       {
+        "subject": "مناعة Immunology",
+        "resource_count": 2
+       },
+       {
+        "subject": "نفسية",
+        "resource_count": 2
+       },
+       {
+        "subject": "أشعة صدر",
+        "resource_count": 1
+       },
+       {
+        "subject": "أشعة قلب",
+        "resource_count": 1
+       },
+       {
+        "subject": "جراحة عظام",
+        "resource_count": 1
+       },
+       {
+        "subject": "شبكية وزجاجي",
+        "resource_count": 1
+       },
+       {
+        "subject": "صحة الطفل",
+        "resource_count": 1
+       },
+       {
+        "subject": "عيون",
+        "resource_count": 1
+       },
+       {
+        "subject": "عيون أساسية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مصطلحات طبية",
+        "resource_count": 1
+       },
+       {
+        "subject": "نفسية عامة",
+        "resource_count": 1
+       },
+       {
+        "subject": "ولادة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طب بيطري",
+      "raw_variants": [
+       "طب بيطري"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تشريح بيطري",
+        "resource_count": 1
+       },
+       {
+        "subject": "طفيليات",
+        "resource_count": 1
+       },
+       {
+        "subject": "فارماكولوجيا بيطرية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طباعة ثلاثية",
+      "raw_variants": [
+       "طباعة ثلاثية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أساسيات الطباعة ثلاثية الأبعاد",
+        "resource_count": 1
+       },
+       {
+        "subject": "تعلم الطباعة ثلاثية الأبعاد",
+        "resource_count": 1
+       },
+       {
+        "subject": "طباعة ثلاثية الأبعاد",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "طبخ احترافي",
+      "raw_variants": [
+       "طبخ احترافي"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أساسيات الطبخ",
+        "resource_count": 2
+       },
+       {
+        "subject": "فن الطهي",
+        "resource_count": 1
+       },
+       {
+        "subject": "معجنات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علم بيانات",
+      "raw_variants": [
+       "علم بيانات"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "علم البيانات مع بايثون",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم البيانات وتعلم الآلة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علم مواد متقدم",
+      "raw_variants": [
+       "علم مواد متقدم"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "علم المواد",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة المواد",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علوم أرض",
+      "raw_variants": [
+       "علوم أرض"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "علوم أرض",
+        "resource_count": 3
+       }
+      ]
+     },
+     {
+      "grade": "علوم البيانات",
+      "raw_variants": [
+       "علوم البيانات"
+      ],
+      "resource_count": 5,
+      "subjects": [
+       {
+        "subject": "بيانات ضخمة",
+        "resource_count": 5
+       }
+      ]
+     },
+     {
+      "grade": "علوم الحاسب",
+      "raw_variants": [
+       "علوم الحاسب"
+      ],
+      "resource_count": 12,
+      "subjects": [
+       {
+        "subject": "بلوكتشين",
+        "resource_count": 5
+       },
+       {
+        "subject": "ذكاء اصطناعي متقدم",
+        "resource_count": 5
+       },
+       {
+        "subject": "إنترنت أشياء",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "علوم بحار",
+      "raw_variants": [
+       "علوم بحار"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "بيئة بحرية",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "علوم بحرية ومصايد",
+      "raw_variants": [
+       "علوم بحرية ومصايد"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "استزراع سمكي مكثف",
+        "resource_count": 1
+       },
+       {
+        "subject": "مزارع سمكية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علوم سياسية وعلاقات دولية",
+      "raw_variants": [
+       "علوم سياسية وعلاقات دولية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "مبادئ العلوم السياسية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مدخل العلوم السياسية",
+        "resource_count": 1
+       },
+       {
+        "subject": "نظرية العلاقات الدولية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علوم شرعية وإنسانية وتربوية",
+      "raw_variants": [
+       "علوم شرعية وإنسانية وتربوية"
+      ],
+      "resource_count": 47,
+      "subjects": [
+       {
+        "subject": "تاريخ",
+        "resource_count": 3
+       },
+       {
+        "subject": "تربية خاصة",
+        "resource_count": 3
+       },
+       {
+        "subject": "جغرافيا",
+        "resource_count": 3
+       },
+       {
+        "subject": "حديث ومصطلح حديث",
+        "resource_count": 3
+       },
+       {
+        "subject": "خدمة اجتماعية",
+        "resource_count": 3
+       },
+       {
+        "subject": "عقيدة",
+        "resource_count": 3
+       },
+       {
+        "subject": "علم اجتماع",
+        "resource_count": 3
+       },
+       {
+        "subject": "علم نفس",
+        "resource_count": 3
+       },
+       {
+        "subject": "علوم قرآن وتفسير",
+        "resource_count": 3
+       },
+       {
+        "subject": "فقه",
+        "resource_count": 3
+       },
+       {
+        "subject": "قياس وتقويم تربوي",
+        "resource_count": 3
+       },
+       {
+        "subject": "لغة إنجليزية وترجمة",
+        "resource_count": 3
+       },
+       {
+        "subject": "مناهج وطرق تدريس",
+        "resource_count": 3
+       },
+       {
+        "subject": "أصول فقه",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغة عربية أدب",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغة عربية بلاغة",
+        "resource_count": 2
+       },
+       {
+        "subject": "لغة عربية نحو",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "علوم طبية تطبيقية",
+      "raw_variants": [
+       "علوم طبية تطبيقية"
+      ],
+      "resource_count": 43,
+      "subjects": [
+       {
+        "subject": "مختبرات إكلينيكية - بنك دم",
+        "resource_count": 2
+       },
+       {
+        "subject": "أشعة - تقنية تصوير",
+        "resource_count": 1
+       },
+       {
+        "subject": "أشعة - مقدمة",
+        "resource_count": 1
+       },
+       {
+        "subject": "أشعة - وضعيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "أشعة - وضعيات تصوير",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة صحية - جودة وسلامة",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة صحية - عمليات مستشفيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة صحية - موارد بشرية",
+        "resource_count": 1
+       },
+       {
+        "subject": "بصريات - انكسار",
+        "resource_count": 1
+       },
+       {
+        "subject": "بصريات - بصريات عينية",
+        "resource_count": 1
+       },
+       {
+        "subject": "بصريات - عدسات لاصقة",
+        "resource_count": 1
+       },
+       {
+        "subject": "تغذية علاجية - أساسيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تغذية علاجية - تغذية معوية",
+        "resource_count": 1
+       },
+       {
+        "subject": "تغذية علاجية - مستشفيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية تخدير - غرف عمليات",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية تخدير - فارماكولوجي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنية تخدير - فسيولوجيا تطبيقية",
+        "resource_count": 1
+       },
+       {
+        "subject": "خدمات طبية طارئة - تحضير اختبار",
+        "resource_count": 1
+       },
+       {
+        "subject": "خدمات طبية طارئة - فني طوارئ",
+        "resource_count": 1
+       },
+       {
+        "subject": "خدمات طبية طارئة - محاضرات",
+        "resource_count": 1
+       },
+       {
+        "subject": "صحة عامة - عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "صحة عامة - وبائيات وإحصاء حيوي",
+        "resource_count": 1
+       },
+       {
+        "subject": "صحة عامة - وبائيات وطرق بحث",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج تنفسي - عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج تنفسي - فسيولوجيا",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج تنفسي - فسيولوجيا تنفس",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج طبيعي - عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج طبيعي - عصبي",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج طبيعي - عضلي هيكلي",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج طبيعي - فسيولوجيا تمرين",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج وظيفي - أطفال وشباب",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج وظيفي - تحضير مهني",
+        "resource_count": 1
+       },
+       {
+        "subject": "علاج وظيفي - عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات إكلينيكية - عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات إكلينيكية - كيمياء إكلينيكية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات إكلينيكية - مايكرو",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات إكلينيكية - هيماتولوجي",
+        "resource_count": 1
+       },
+       {
+        "subject": "مختبرات متقدمة",
+        "resource_count": 1
+       },
+       {
+        "subject": "معلوماتية صحية - تحليل بيانات",
+        "resource_count": 1
+       },
+       {
+        "subject": "معلوماتية صحية - معلوماتية طبية",
+        "resource_count": 1
+       },
+       {
+        "subject": "معلوماتية صحية - مقدمة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "علوم طبيعية",
+      "raw_variants": [
+       "علوم طبيعية"
+      ],
+      "resource_count": 45,
+      "subjects": [
+       {
+        "subject": "إحصاء واحتمالات",
+        "resource_count": 3
+       },
+       {
+        "subject": "جيولوجيا",
+        "resource_count": 3
+       },
+       {
+        "subject": "رياضيات تفاضل وتكامل",
+        "resource_count": 3
+       },
+       {
+        "subject": "زراعة",
+        "resource_count": 3
+       },
+       {
+        "subject": "فيزياء ميكانيكا كلاسيكية",
+        "resource_count": 3
+       },
+       {
+        "subject": "أحياء بيئة",
+        "resource_count": 2
+       },
+       {
+        "subject": "أحياء جزيئية",
+        "resource_count": 2
+       },
+       {
+        "subject": "أحياء خلية",
+        "resource_count": 2
+       },
+       {
+        "subject": "أحياء وراثة",
+        "resource_count": 2
+       },
+       {
+        "subject": "رياضيات تحليل حقيقي",
+        "resource_count": 2
+       },
+       {
+        "subject": "رياضيات جبر خطي",
+        "resource_count": 2
+       },
+       {
+        "subject": "رياضيات معادلات تفاضلية",
+        "resource_count": 2
+       },
+       {
+        "subject": "علوم أغذية",
+        "resource_count": 2
+       },
+       {
+        "subject": "علوم بيئة",
+        "resource_count": 2
+       },
+       {
+        "subject": "فيزياء حديثة وكم",
+        "resource_count": 2
+       },
+       {
+        "subject": "فيزياء كهرومغناطيسية",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء تحليلية",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء عضوية",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء غير عضوية",
+        "resource_count": 2
+       },
+       {
+        "subject": "كيمياء فيزيائية",
+        "resource_count": 2
+       }
+      ]
+     },
+     {
+      "grade": "غابات",
+      "raw_variants": [
+       "غابات"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "إدارة حرائق الغابات",
+        "resource_count": 1
+       },
+       {
+        "subject": "إدارة غابات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "فلسفة",
+      "raw_variants": [
+       "فلسفة"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "تاريخ الفلسفة",
+        "resource_count": 1
+       },
+       {
+        "subject": "فلسفة حديثة",
+        "resource_count": 1
+       },
+       {
+        "subject": "مقدمات الفلسفة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "فلك",
+      "raw_variants": [
+       "فلك"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "فلك",
+        "resource_count": 3
+       }
+      ]
+     },
+     {
+      "grade": "فلك وفضاء",
+      "raw_variants": [
+       "فلك وفضاء"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "علم الفلك",
+        "resource_count": 1
+       },
+       {
+        "subject": "فيزياء فلكية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مسائل فلك",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "قانون",
+      "raw_variants": [
+       "قانون"
+      ],
+      "resource_count": 5,
+      "subjects": [
+       {
+        "subject": "قانون دولي وجنائي",
+        "resource_count": 5
+       }
+      ]
+     },
+     {
+      "grade": "قانون دولي",
+      "raw_variants": [
+       "قانون دولي"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "قانون دولي عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "قانون دولي للبحار",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "قرآن",
+      "raw_variants": [
+       "قرآن"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "تأهيل معلمي القرآن",
+        "resource_count": 1
+       },
+       {
+        "subject": "تحفيظ ومدارس أهلية",
+        "resource_count": 1
+       },
+       {
+        "subject": "تدريس القرآن",
+        "resource_count": 1
+       },
+       {
+        "subject": "حفظ وتلاوة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "قراءات وتجويد",
+      "raw_variants": [
+       "قراءات وتجويد"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "القراءات العشر",
+        "resource_count": 2
+       },
+       {
+        "subject": "أصول القراءات",
+        "resource_count": 1
+       },
+       {
+        "subject": "جمع القراءات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "لغات عالمية",
+      "raw_variants": [
+       "لغات عالمية"
+      ],
+      "resource_count": 6,
+      "subjects": [
+       {
+        "subject": "ألماني",
+        "resource_count": 1
+       },
+       {
+        "subject": "إسباني",
+        "resource_count": 1
+       },
+       {
+        "subject": "صيني",
+        "resource_count": 1
+       },
+       {
+        "subject": "فرنسي",
+        "resource_count": 1
+       },
+       {
+        "subject": "كوري",
+        "resource_count": 1
+       },
+       {
+        "subject": "ياباني",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "لوجستيات عالمية",
+      "raw_variants": [
+       "لوجستيات عالمية"
+      ],
+      "resource_count": 1,
+      "subjects": [
+       {
+        "subject": "شحن دولي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "مالية إسلامية",
+      "raw_variants": [
+       "مالية إسلامية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "فقه معاملات مالية معاصرة",
+        "resource_count": 1
+       },
+       {
+        "subject": "معاملات بنكية ومصرفية",
+        "resource_count": 1
+       },
+       {
+        "subject": "معاملات مالية ومصرفية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "محاسبة",
+      "raw_variants": [
+       "محاسبة"
+      ],
+      "resource_count": 12,
+      "subjects": [
+       {
+        "subject": "محاسبة ضريبية وزكاة سعودية",
+        "resource_count": 6
+       },
+       {
+        "subject": "بنوك",
+        "resource_count": 5
+       },
+       {
+        "subject": "تأمين",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "معالجة لغة طبيعية",
+      "raw_variants": [
+       "معالجة لغة طبيعية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "NLP التطبيقي",
+        "resource_count": 1
+       },
+       {
+        "subject": "أساسيات NLP",
+        "resource_count": 1
+       },
+       {
+        "subject": "المحولات ونماذج اللغات الكبيرة",
+        "resource_count": 1
+       },
+       {
+        "subject": "معالجة اللغة الطبيعية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "مكتبات ومعلومات",
+      "raw_variants": [
+       "مكتبات ومعلومات"
+      ],
+      "resource_count": 2,
+      "subjects": [
+       {
+        "subject": "بيبليوغرافيا",
+        "resource_count": 1
+       },
+       {
+        "subject": "مجتمع المعلومات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "مناخ",
+      "raw_variants": [
+       "مناخ"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أزمة المناخ والتكيف",
+        "resource_count": 1
+       },
+       {
+        "subject": "جغرافيا مناخية",
+        "resource_count": 1
+       },
+       {
+        "subject": "مناخ دينامي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "منطق",
+      "raw_variants": [
+       "منطق"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "علم المنطق",
+        "resource_count": 2
+       },
+       {
+        "subject": "منطق للمبتدئين",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "ميكاترونكس",
+      "raw_variants": [
+       "ميكاترونكس"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "دليل ميكاترونكس",
+        "resource_count": 1
+       },
+       {
+        "subject": "مقدمة ميكاترونكس",
+        "resource_count": 1
+       },
+       {
+        "subject": "نظرية التحكم الآلي",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة الميكاترونكس",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "نانوتقنية",
+      "raw_variants": [
+       "نانوتقنية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أساسيات النانوتكنولوجي",
+        "resource_count": 1
+       },
+       {
+        "subject": "تقنيات النانو",
+        "resource_count": 1
+       },
+       {
+        "subject": "علم وتكنولوجيا النانو",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة",
+      "raw_variants": [
+       "هندسة"
+      ],
+      "resource_count": 69,
+      "subjects": [
+       {
+        "subject": "عمارة وتصميم داخلي",
+        "resource_count": 3
+       },
+       {
+        "subject": "هندسة بترول",
+        "resource_count": 3
+       },
+       {
+        "subject": "هندسة طبية حيوية",
+        "resource_count": 3
+       },
+       {
+        "subject": "أساسيات استاتيكا وديناميكا",
+        "resource_count": 2
+       },
+       {
+        "subject": "أساسيات رياضيات هندسية",
+        "resource_count": 2
+       },
+       {
+        "subject": "أساسيات مواد هندسية",
+        "resource_count": 2
+       },
+       {
+        "subject": "ميكاترونكس",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة صناعية إدارة إنتاج",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة صناعية بحوث عمليات",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة صناعية جودة",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة طيران وفضاء",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة كهربائية آلات",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة كهربائية تحكم",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة كهربائية دوائر",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة كيميائية انتقال حرارة",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة كيميائية مفاعلات",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة مدنية إنشاءات",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة مدنية خرسانة",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة مدنية مساحة",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة ميكانيكية تصميم",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة ميكانيكية ديناميكا حرارية",
+        "resource_count": 2
+       },
+       {
+        "subject": "هندسة ميكانيكية ميكانيكا موائع",
+        "resource_count": 2
+       },
+       {
+        "subject": "أساسيات رسم هندسي",
+        "resource_count": 1
+       },
+       {
+        "subject": "عمارة تاريخ",
+        "resource_count": 1
+       },
+       {
+        "subject": "عمارة تقنية بناء",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة إلكترونيات تناظرية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة إلكترونيات دوائر",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة إنشائية لا خطية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة إنشائية متقدمة",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة اتصالات أساسيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة اتصالات لاسلكية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة بيئية أساسيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة بيئية مياه وصرف",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة تعدين تحت أرضي",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة تعدين سطحي",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة جيوتقنية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة جيوتقنية متقدمة",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة كهربائية قوى",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة كيميائية انتقال كتلة",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة مدنية طرق",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة نقل",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة نقل عام",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة نووية فيزياء",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة نووية مفاعلات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة الحاسب",
+      "raw_variants": [
+       "هندسة الحاسب"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "إنترنت أشياء",
+        "resource_count": 3
+       },
+       {
+        "subject": "روبوتات",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة الميكاترونكس",
+      "raw_variants": [
+       "هندسة الميكاترونكس"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "روبوتات",
+        "resource_count": 4
+       }
+      ]
+     },
+     {
+      "grade": "هندسة برمجيات Software Engineering",
+      "raw_variants": [
+       "هندسة برمجيات Software Engineering"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "هندسة البرمجيات",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة البرمجيات الشاملة",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة برمجيات متقدمة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة بيئية ومائية",
+      "raw_variants": [
+       "هندسة بيئية ومائية"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "معالجة مياه الصرف",
+        "resource_count": 1
+       },
+       {
+        "subject": "منهج الهندسة البيئية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة صحية",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة صرف صحي",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة بيانات",
+      "raw_variants": [
+       "هندسة بيانات"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "أساسيات هندسة البيانات",
+        "resource_count": 1
+       },
+       {
+        "subject": "مخطط هندسة البيانات",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة البيانات والبيانات الضخمة",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة ذكاء اصطناعي AI Engineering",
+      "raw_variants": [
+       "هندسة ذكاء اصطناعي AI Engineering"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "الذكاء الاصطناعي للمهندسين",
+        "resource_count": 1
+       },
+       {
+        "subject": "هندسة وكلاء الذكاء الاصطناعي",
+        "resource_count": 1
+       },
+       {
+        "subject": "وكلاء الذكاء الاصطناعي n8n",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة سحابية",
+      "raw_variants": [
+       "هندسة سحابية"
+      ],
+      "resource_count": 1,
+      "subjects": [
+       {
+        "subject": "Microsoft Azure Administrator",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة فضاء وأقمار",
+      "raw_variants": [
+       "هندسة فضاء وأقمار"
+      ],
+      "resource_count": 4,
+      "subjects": [
+       {
+        "subject": "أساسيات أنظمة الفضاء",
+        "resource_count": 1
+       },
+       {
+        "subject": "أقمار صناعية",
+        "resource_count": 1
+       },
+       {
+        "subject": "أقمار صناعية صغيرة CubeSats",
+        "resource_count": 1
+       },
+       {
+        "subject": "ميكانيكا مدارية",
+        "resource_count": 1
+       }
+      ]
+     },
+     {
+      "grade": "هندسة نووية",
+      "raw_variants": [
+       "هندسة نووية"
+      ],
+      "resource_count": 3,
+      "subjects": [
+       {
+        "subject": "فيزياء نووية",
+        "resource_count": 1
+       },
+       {
+        "subject": "فيزياء نووية جامعية",
+        "resource_count": 1
+       },
+       {
+        "subject": "موضوعات هندسة نووية",
+        "resource_count": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "topic_inventory": {
+  "school_bank": {
+   "total_questions": 240,
+   "by_stage": {
+    "ابتدائي": 80,
+    "متوسط": 80,
+    "ثانوي": 80
+   },
+   "secondary_distinct_lessons": 76,
+   "secondary_by_subject": {
+    "رياضيات": 14,
+    "فيزياء": 12,
+    "كيمياء": 12,
+    "أحياء": 12,
+    "إنجليزي Mega Goal": 10,
+    "كفايات لغوية": 8,
+    "تقنية رقمية": 6,
+    "اجتماعيات/تاريخ": 6
+   }
+  },
+  "qudrat": {
+   "quantitative_questions": 288,
+   "quantitative_patterns": {
+    "التناسب الطردي والعكسي": 36,
+    "النسبة المئوية": 36,
+    "الهندسة والزوايا": 36,
+    "المقارنات": 36,
+    "الأعمار": 36,
+    "الحركة والسرعة": 36,
+    "الأسس والجذور": 36,
+    "الإحصاء": 36
+   },
+   "quantitative_sub_lessons": 62,
+   "verbal_questions": 225,
+   "verbal_patterns": {
+    "التناظر اللفظي": 45,
+    "إكمال الجمل": 45,
+    "الخطأ السياقي": 45,
+    "استيعاب المقروء": 45,
+    "المفردة الشاذة": 45
+   },
+   "verbal_sub_lessons": 144
+  },
+  "tahsili": {
+   "total_questions": 40,
+   "by_subject": {
+    "رياضيات تحصيلي": 10,
+    "فيزياء تحصيلي": 10,
+    "كيمياء تحصيلي": 10,
+    "أحياء تحصيلي": 10
+   },
+   "distinct_topics": 31,
+   "topics_by_subject": {
+    "أحياء تحصيلي": [
+     "أجهزة الجسم",
+     "الخلية",
+     "النبات",
+     "بيئة",
+     "جزيئات حيوية",
+     "هرمونات",
+     "وراثة"
+    ],
+    "رياضيات تحصيلي": [
+     "تفاضل",
+     "تكامل",
+     "حساب مثلثات",
+     "دوال",
+     "معادلات تربيعية"
+    ],
+    "فيزياء تحصيلي": [
+     "الشغل",
+     "ثوابت فيزيائية",
+     "جاذبية",
+     "طاقة الحركة",
+     "قانون أوم",
+     "قانون نيوتن الثاني",
+     "قدرة كهربائية",
+     "موجات",
+     "وحدات"
+    ],
+    "كيمياء تحصيلي": [
+     "الأحماض والقواعد",
+     "الجدول الدوري",
+     "الغلاف الجوي",
+     "الكتلة المولية",
+     "المول",
+     "تفاعلات",
+     "رموز العناصر",
+     "روابط كيميائية",
+     "صيغ كيميائية",
+     "كيمياء الأرض"
+    ]
+   }
+  },
+  "whiteboard_scenarios": {
+   "total": 70,
+   "by_stage": {
+    "ابتدائي": 12,
+    "متوسط": 21,
+    "ثانوي": 29,
+    "جامعة": 8
+   },
+   "secondary_concepts": [
+    {
+     "grade": "أول",
+     "subject": "أحياء",
+     "concept": "تركيب الخلية الحيوانية"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "أحياء",
+     "concept": "التنفس الخلوي"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "أحياء",
+     "concept": "تركيب DNA"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "أحياء",
+     "concept": "الانقسام المتساوي"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "أحياء",
+     "concept": "القلب والدورة الدموية"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "أحياء",
+     "concept": "الخلية العصبية والإشارة"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "أحياء",
+     "concept": "وراثة مندل ومربع بانيت"
+    },
+    {
+     "grade": "أول",
+     "subject": "فيزياء",
+     "concept": "التسارع"
+    },
+    {
+     "grade": "أول",
+     "subject": "فيزياء",
+     "concept": "قوانين نيوتن للحركة"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "فيزياء",
+     "concept": "الطاقة الحركية والوضع"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "فيزياء",
+     "concept": "الموجات وطولها وترددها"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "فيزياء",
+     "concept": "العدسات وتكون الصورة"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "فيزياء",
+     "concept": "المجال المغناطيسي"
+    },
+    {
+     "grade": "أول",
+     "subject": "كيمياء",
+     "concept": "الجدول الدوري"
+    },
+    {
+     "grade": "أول",
+     "subject": "كيمياء",
+     "concept": "الرابطة الأيونية والتساهمية"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "كيمياء",
+     "concept": "موازنة المعادلة الكيميائية"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "كيمياء",
+     "concept": "المول وعدد أفوجادرو"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "كيمياء",
+     "concept": "الاتزان الكيميائي"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "كيمياء",
+     "concept": "الأكسدة والاختزال"
+    },
+    {
+     "grade": "أول",
+     "subject": "رياضيات",
+     "concept": "الدالة وتمثيلها"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "رياضيات",
+     "concept": "الاحتمال"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "رياضيات",
+     "concept": "قوانين الأسس"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "رياضيات",
+     "concept": "اللوغاريتمات"
+    },
+    {
+     "grade": "أول",
+     "subject": "إنجليزي",
+     "concept": "First Conditional"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "إنجليزي",
+     "concept": "Passive Voice"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "إنجليزي",
+     "concept": "Modal Verbs"
+    },
+    {
+     "grade": "أول",
+     "subject": "حاسب وبرمجة وذكاء اصطناعي",
+     "concept": "الدوال في البرمجة"
+    },
+    {
+     "grade": "ثاني",
+     "subject": "حاسب وبرمجة وذكاء اصطناعي",
+     "concept": "المصفوفات والقوائم"
+    },
+    {
+     "grade": "ثالث",
+     "subject": "حاسب وبرمجة وذكاء اصطناعي",
+     "concept": "الشبكات والإنترنت"
+    }
+   ]
+  }
+ },
+ "first_batch": {
+  "scope": "ثانوي أول/ثاني/ثالث + قدرات كمي/لفظي + تحصيلي علمي",
+  "strategy": "كل مواد الثانوي الثماني (فيزياء، كيمياء، رياضيات، أحياء، كفايات لغوية، لغة إنجليزية، تقنية رقمية، اجتماعيات/تاريخ) + كل أنماط القدرات + مواد التحصيلي الأربع",
+  "secondary_target": 76,
+  "qudrat_target": 13,
+  "tahsili_target": 4,
+  "target_lessons": 93,
+  "generated_lessons": 93,
+  "remaining_lessons_count": 0,
+  "by_stage_subject": [
+   {
+    "stage": "ثانوي",
+    "subject": "أحياء",
+    "generated": 11,
+    "target": 12
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "إنجليزي Mega Goal",
+    "generated": 7,
+    "target": 7
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "اجتماعيات/تاريخ",
+    "generated": 6,
+    "target": 6
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "تقنية رقمية",
+    "generated": 6,
+    "target": 6
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "رياضيات",
+    "generated": 13,
+    "target": 13
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "فيزياء",
+    "generated": 12,
+    "target": 12
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "كفايات لغوية",
+    "generated": 8,
+    "target": 8
+   },
+   {
+    "stage": "ثانوي",
+    "subject": "كيمياء",
+    "generated": 12,
+    "target": 12
+   },
+   {
+    "stage": "قدرات",
+    "subject": "قدرات كمي",
+    "generated": 8,
+    "target": 8
+   },
+   {
+    "stage": "قدرات",
+    "subject": "قدرات لفظي",
+    "generated": 5,
+    "target": 5
+   },
+   {
+    "stage": "تحصيلي",
+    "subject": "أحياء تحصيلي",
+    "generated": 2,
+    "target": 1,
+    "note": "درس مراجعة شامل لمواضيع المادة في البنك"
+   },
+   {
+    "stage": "تحصيلي",
+    "subject": "رياضيات تحصيلي",
+    "generated": 1,
+    "target": 1,
+    "note": "درس مراجعة شامل لمواضيع المادة في البنك"
+   },
+   {
+    "stage": "تحصيلي",
+    "subject": "فيزياء تحصيلي",
+    "generated": 1,
+    "target": 1,
+    "note": "درس مراجعة شامل لمواضيع المادة في البنك"
+   },
+   {
+    "stage": "تحصيلي",
+    "subject": "كيمياء تحصيلي",
+    "generated": 1,
+    "target": 1,
+    "note": "درس مراجعة شامل لمواضيع المادة في البنك"
+   }
+  ],
+  "remaining_lessons": [],
+  "generated_lesson_ids": [
+   "sec-phys-g1-01",
+   "sec-phys-g1-02",
+   "sec-phys-g1-03",
+   "sec-phys-g2-04",
+   "sec-phys-g2-05",
+   "sec-phys-g2-06",
+   "sec-phys-g2-07",
+   "sec-phys-g2-08",
+   "sec-phys-g3-09",
+   "sec-phys-g3-10",
+   "sec-phys-g3-11",
+   "sec-phys-g3-12",
+   "sec-chem-g1-01",
+   "sec-chem-g1-02",
+   "sec-chem-g1-03",
+   "sec-chem-g1-04",
+   "sec-chem-g1-05",
+   "sec-chem-g2-06",
+   "sec-chem-g2-07",
+   "sec-chem-g2-08",
+   "sec-chem-g2-09",
+   "sec-chem-g3-10",
+   "sec-chem-g3-11",
+   "sec-chem-g3-12",
+   "sec-math-g1-01",
+   "sec-math-g1-02",
+   "sec-math-g1-03",
+   "sec-math-g2-04",
+   "sec-math-g2-05",
+   "sec-math-g2-06",
+   "sec-math-g2-07",
+   "sec-math-g2-08",
+   "sec-math-g3-09",
+   "sec-math-g3-10",
+   "sec-math-g3-11",
+   "sec-math-g3-12",
+   "sec-math-g3-13",
+   "sec-bio-g1-01",
+   "sec-bio-g1-02",
+   "sec-bio-g1-03",
+   "sec-bio-g1-04",
+   "sec-bio-g2-05",
+   "sec-bio-g2-06",
+   "sec-bio-g2-07",
+   "sec-bio-g2-08",
+   "sec-bio-g3-09",
+   "sec-bio-g3-10",
+   "sec-bio-g3-11",
+   "sec-bio-g3-12",
+   "sec-kafa-g1-01",
+   "sec-kafa-g1-02",
+   "sec-kafa-g1-03",
+   "sec-kafa-g2-04",
+   "sec-kafa-g2-05",
+   "sec-kafa-g2-06",
+   "sec-kafa-g3-07",
+   "sec-kafa-g3-08",
+   "sec-english-g1-01",
+   "sec-english-g1-02",
+   "sec-english-g2-03",
+   "sec-english-g2-04",
+   "sec-english-g2-05",
+   "sec-english-g3-06",
+   "sec-english-g3-07",
+   "sec-tech-g1-01",
+   "sec-tech-g1-02",
+   "sec-tech-g2-03",
+   "sec-tech-g2-04",
+   "sec-tech-g3-05",
+   "sec-tech-g3-06",
+   "sec-social-g1-01",
+   "sec-social-g1-02",
+   "sec-social-g2-03",
+   "sec-social-g2-04",
+   "sec-social-g3-05",
+   "sec-social-g3-06",
+   "qudrat-quant-01",
+   "qudrat-quant-02",
+   "qudrat-quant-03",
+   "qudrat-quant-04",
+   "qudrat-quant-05",
+   "qudrat-quant-06",
+   "qudrat-quant-07",
+   "qudrat-quant-08",
+   "qudrat-verbal-09",
+   "qudrat-verbal-10",
+   "qudrat-verbal-11",
+   "qudrat-verbal-12",
+   "qudrat-verbal-13",
+   "tahsili-math-01",
+   "tahsili-phys-02",
+   "tahsili-chem-03",
+   "tahsili-bio-04"
+  ],
+  "grade_placement_2026_12_19": {
+   "rule": "نقل باعتماد المالك 2026-12-19 لصفوف نظام المسارات؛ المعرّفات والترتيب ثابتة وكل درس في مرحلة واحدة",
+   "reviewed_lessons": 29,
+   "moved_lessons": 26,
+   "confirmed_in_place_lessons": 3,
+   "details": [
+    {
+     "id": "sec-bio-g1-01",
+     "title": "البناء الضوئي",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "أحياء",
+      "unit": "أحياء 2 — الطاقة الخلوية"
+     }
+    },
+    {
+     "id": "sec-bio-g1-04",
+     "title": "الخلية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "أحياء",
+      "unit": "أحياء 2 — تركيب الخلية ووظائفها"
+     }
+    },
+    {
+     "id": "sec-bio-g3-09",
+     "title": "التطور والتنوع",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "تحصيلي",
+      "grade": "تحصيلي علمي",
+      "subject": "أحياء تحصيلي",
+      "unit": "تحصيلي علمي — إثراء: التنوع والتطور"
+     }
+    },
+    {
+     "id": "sec-bio-g3-10",
+     "title": "التقنية الحيوية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "أحياء",
+      "unit": "أحياء 2 — الوراثة الجزيئية"
+     }
+    },
+    {
+     "id": "sec-bio-g3-11",
+     "title": "الهرمونات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "أحياء",
+      "unit": "أحياء 2 — جهاز الغدد الصم"
+     }
+    },
+    {
+     "id": "sec-bio-g3-12",
+     "title": "الوراثة",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "أحياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "أحياء",
+      "unit": "أحياء 2 — التكاثر الجنسي والوراثة"
+     }
+    },
+    {
+     "id": "sec-chem-g1-01",
+     "title": "الجدول الدوري",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 2 — الجدول الدوري وتدرج الخواص"
+     }
+    },
+    {
+     "id": "sec-chem-g1-03",
+     "title": "الروابط الكيميائية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 2 — الروابط الكيميائية"
+     }
+    },
+    {
+     "id": "sec-chem-g2-06",
+     "title": "الأحماض",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 3 — الأحماض والقواعد"
+     }
+    },
+    {
+     "id": "sec-chem-g2-07",
+     "title": "الأحماض والقواعد",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 3 — الأحماض والقواعد"
+     }
+    },
+    {
+     "id": "sec-chem-g2-09",
+     "title": "المول",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 1 — المول"
+     }
+    },
+    {
+     "id": "sec-chem-g3-11",
+     "title": "الأيونات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 2 — المركبات الأيونية"
+     }
+    },
+    {
+     "id": "sec-chem-g3-12",
+     "title": "الطاقة في التفاعلات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "كيمياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "كيمياء",
+      "unit": "كيمياء 2 — الطاقة والتغيرات الكيميائية"
+     }
+    },
+    {
+     "id": "sec-math-g1-01",
+     "title": "الاحتمالات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 2 — الاحتمالات"
+     }
+    },
+    {
+     "id": "sec-math-g1-02",
+     "title": "المتتابعات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 2 — المتتابعات والمتسلسلات"
+     }
+    },
+    {
+     "id": "sec-math-g1-03",
+     "title": "المعادلات التربيعية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 2 — كثيرات الحدود والمعادلات"
+     }
+    },
+    {
+     "id": "sec-math-g2-04",
+     "title": "اللوغاريتمات",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 3 — العلاقات والدوال الأسية واللوغاريتمية"
+     }
+    },
+    {
+     "id": "sec-math-g2-06",
+     "title": "الميل",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 1 — التوازي والتعامد"
+     }
+    },
+    {
+     "id": "sec-math-g2-07",
+     "title": "الهندسة التحليلية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 1 — البرهان الإحداثي والتوازي والتعامد"
+     }
+    },
+    {
+     "id": "sec-math-g3-10",
+     "title": "التباديل والتوافيق",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "رياضيات"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "رياضيات",
+      "unit": "رياضيات 2 — الاحتمال باستعمال التباديل والتوافيق"
+     }
+    },
+    {
+     "id": "sec-phys-g1-02",
+     "title": "الزخم",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "فيزياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "فيزياء",
+      "unit": "فيزياء 2 — الزخم وحفظه"
+     }
+    },
+    {
+     "id": "sec-phys-g2-05",
+     "title": "الضغط",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "فيزياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "فيزياء",
+      "unit": "فيزياء 3 — حالات المادة وخصائص الموائع"
+     }
+    },
+    {
+     "id": "sec-phys-g2-08",
+     "title": "الكهرباء",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "فيزياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "فيزياء",
+      "unit": "فيزياء 3 — الكهرباء التيارية والدوائر"
+     }
+    },
+    {
+     "id": "sec-phys-g3-10",
+     "title": "الجاذبية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "فيزياء"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "فيزياء",
+      "unit": "فيزياء 2 — الجاذبية"
+     }
+    },
+    {
+     "id": "sec-social-g2-03",
+     "title": "تاريخ السعودية — الدولة الثانية وأئمتها",
+     "action": "confirmed_in_place",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "اجتماعيات/تاريخ"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "اجتماعيات/تاريخ",
+      "unit": "التاريخ — تاريخ المملكة العربية السعودية"
+     }
+    },
+    {
+     "id": "sec-social-g2-04",
+     "title": "الاقتصاد الوطني",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثاني الثانوي",
+      "subject": "اجتماعيات/تاريخ"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "اجتماعيات/تاريخ",
+      "unit": "الدراسات الاجتماعية — المملكة والعالم والاقتصاد"
+     }
+    },
+    {
+     "id": "sec-social-g3-05",
+     "title": "الجغرافيا السياسية",
+     "action": "confirmed_in_place",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "اجتماعيات/تاريخ"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "اجتماعيات/تاريخ",
+      "unit": "الجغرافيا — مكانة المملكة"
+     }
+    },
+    {
+     "id": "sec-social-g3-06",
+     "title": "البيئة والتنمية",
+     "action": "moved",
+     "from": {
+      "stage": "ثانوي",
+      "grade": "الثالث الثانوي",
+      "subject": "اجتماعيات/تاريخ"
+     },
+     "to": {
+      "stage": "ثانوي",
+      "grade": "الأول الثانوي",
+      "subject": "اجتماعيات/تاريخ",
+      "unit": "الدراسات الاجتماعية — البيئة والتنمية"
+     }
+    },
+    {
+     "id": "tahsili-chem-03",
+     "title": "مراجعة كيمياء التحصيلي: ذرة وروابط ومول وأحماض وتفاعلات",
+     "action": "confirmed_in_place",
+     "from": {
+      "stage": "تحصيلي",
+      "grade": "تحصيلي علمي",
+      "subject": "كيمياء تحصيلي"
+     },
+     "to": {
+      "stage": "تحصيلي",
+      "grade": "تحصيلي علمي",
+      "subject": "كيمياء تحصيلي",
+      "unit": "تحصيلي علمي"
+     }
+    }
+   ]
+  }
+ }
+}

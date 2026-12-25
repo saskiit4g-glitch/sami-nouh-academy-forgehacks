@@ -3,9 +3,9 @@
     "short_name": "أكاديمية سامي",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F4F7FC",
-    "theme_color": "#1D4ED8",
-    "description": "أكاديمية سامي نوح — مسار تعلم مرحلي ودروس كاملة بشرح وبطاقات ملخص وأسئلة من المناهج السعودية. Made by: Sami Nouh",
+    "background_color": "#12161A",
+    "theme_color": "#12161A",
+    "description": "أكاديمية سامي نوح — تعلّم بذكاء.. واصنع مستقبلك. دروس ومسار لعبي ومعلّم ذكي من منهجك. Made by: Sami Nouh",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
@@ -33,5 +33,59 @@
         }
     ],
     "lang": "ar",
-    "dir": "rtl"
+    "dir": "rtl",
+    "shortcuts": [
+        {
+            "name": "اسأل سامي AI",
+            "short_name": "اسأل سامي",
+            "description": "شات المعلّم الذكي من دروسك",
+            "url": "./?shortcut=ai",
+            "icons": [
+                {
+                    "src": "icons/dolphin-96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "الدروس",
+            "short_name": "الدروس",
+            "description": "كتب ودروس صفك",
+            "url": "./?shortcut=lessons",
+            "icons": [
+                {
+                    "src": "icons/dolphin-96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "المكافآت",
+            "short_name": "المكافآت",
+            "description": "نقاطي وجواهري وشعلتي",
+            "url": "./?shortcut=rewards",
+            "icons": [
+                {
+                    "src": "icons/dolphin-96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "قدرات وتحصيلي",
+            "short_name": "قدرات",
+            "description": "تدريب قدرات وتحصيلي",
+            "url": "./?shortcut=qudrat",
+            "icons": [
+                {
+                    "src": "icons/dolphin-96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        }
+    ]
 }
